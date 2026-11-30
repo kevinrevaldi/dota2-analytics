@@ -1,8 +1,8 @@
 # Dota 2 Pro Scene Analytics
 
 A portfolio project that turns professional Dota 2 tournament data into
-analysis: hero meta, team form, and (in later phases) draft-based win
-prediction and a patch-notes RAG assistant.
+analysis: hero meta, team form, draft-based win prediction, and a
+patch-notes RAG assistant.
 
 Data comes from the free [OpenDota API](https://docs.opendota.com/) — no API
 key required for the endpoints used here.
@@ -57,12 +57,39 @@ player execution is the rest — which is exactly what the numbers show.
 Strongest Radiant-side heroes by logistic coefficient: Keeper of the
 Light, Lone Druid, Bane, Treant Protector, Bounty Hunter.
 
-## Roadmap
+## Phase 3 — Patch & meta RAG assistant (done)
 
-- **Phase 3 — Patch & meta RAG assistant.** A retrieval-augmented chatbot
-  (LangChain + ChromaDB + FastAPI) over official patch notes and hero/item
-  documentation — the same architecture as my undergraduate thesis, applied
-  to a new domain.
+A retrieval-augmented assistant over patch notes and hero/item data — the
+same architecture as my undergraduate thesis (LangChain + ChromaDB +
+FastAPI), applied to a new domain.
+
+- `rag/ingest.py` builds the corpus: 518 documents — 127 heroes with their
+  abilities and 368 items from dotaconstants (odota), plus the Liquipedia
+  patch notes for 7.37–7.39 split by section.
+- `rag/build_index.py` chunks the corpus (800/120) and indexes it into a
+  persistent Chroma store — **1,376 chunks**. Embeddings default to a local
+  ONNX all-MiniLM-L6-v2 (no API key needed); setting
+  `EMBEDDING_BACKEND=gemini` switches to gemini-embedding-001, the model
+  used in the thesis.
+- `rag/app.py` serves `GET /health` and `POST /ask`. With a
+  `GEMINI_API_KEY` or `GROQ_API_KEY` set, answers are generated
+  (gemini-2.5-flash / llama-3.3-70b-versatile) grounded in the retrieved
+  passages; without a key it runs in retrieval-only mode and returns the
+  passages with their sources. `rag/ask.py` is a CLI demo of the same
+  retrieval.
+
+```bash
+python rag/ingest.py && python rag/build_index.py
+uvicorn rag.app:app --port 8000
+curl -X POST localhost:8000/ask -H "Content-Type: application/json" \
+     -d '{"question": "What does Black King Bar do?"}'
+```
+
+**Honest notes.** Retrieval quality with the small local embedding model
+is decent but imperfect — near-identical names (Black King Bar vs Monkey
+King Bar) can outrank the exact item. That is an embedding-model limit,
+not a pipeline bug, and it is exactly the kind of thing the Gemini
+embedding backend improves.
 
 ## Notes
 
