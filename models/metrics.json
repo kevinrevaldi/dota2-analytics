@@ -1,0 +1,118 @@
+{
+  "dataset_table": "drafts_bulk",
+  "dataset_matches": 7965,
+  "train_matches": 6372,
+  "test_matches": 1593,
+  "split": "chronological 80/20",
+  "results": [
+    {
+      "model": "baseline_majority",
+      "accuracy": 0.5028,
+      "roc_auc": 0.5,
+      "log_loss": 0.6939
+    },
+    {
+      "model": "logistic_regression",
+      "accuracy": 0.5223,
+      "roc_auc": 0.524,
+      "log_loss": 0.7086
+    },
+    {
+      "model": "random_forest",
+      "accuracy": 0.5273,
+      "roc_auc": 0.5299,
+      "log_loss": 0.6991
+    },
+    {
+      "model": "gradient_boosting",
+      "accuracy": 0.5129,
+      "roc_auc": 0.5215,
+      "log_loss": 0.6985
+    }
+  ],
+  "best_model": "random_forest",
+  "strongest_radiant_heroes": [
+    {
+      "hero": "Keeper of the Light",
+      "net_coefficient": 0.81
+    },
+    {
+      "hero": "Lone Druid",
+      "net_coefficient": 0.79
+    },
+    {
+      "hero": "Bane",
+      "net_coefficient": 0.647
+    },
+    {
+      "hero": "Treant Protector",
+      "net_coefficient": 0.636
+    },
+    {
+      "hero": "Bounty Hunter",
+      "net_coefficient": 0.602
+    },
+    {
+      "hero": "Enigma",
+      "net_coefficient": 0.476
+    },
+    {
+      "hero": "Chen",
+      "net_coefficient": 0.463
+    },
+    {
+      "hero": "Nyx Assassin",
+      "net_coefficient": 0.441
+    },
+    {
+      "hero": "Kez",
+      "net_coefficient": 0.387
+    },
+    {
+      "hero": "Clockwerk",
+      "net_coefficient": 0.381
+    }
+  ],
+  "weakest_radiant_heroes": [
+    {
+      "hero": "Medusa",
+      "net_coefficient": -0.624
+    },
+    {
+      "hero": "Underlord",
+      "net_coefficient": -0.513
+    },
+    {
+      "hero": "Ursa",
+      "net_coefficient": -0.492
+    },
+    {
+      "hero": "Sand King",
+      "net_coefficient": -0.47
+    },
+    {
+      "hero": "Razor",
+      "net_coefficient": -0.467
+    },
+    {
+      "hero": "Phantom Assassin",
+      "net_coefficient": -0.433
+    },
+    {
+      "hero": "Bristleback",
+      "net_coefficient": -0.422
+    },
+    {
+      "hero": "Gyrocopter",
+      "net_coefficient": -0.398
+    },
+    {
+      "hero": "Weaver",
+      "net_coefficient": -0.397
+    },
+    {
+      "hero": "Death Prophet",
+      "net_coefficient": -0.381
+    }
+  ]
+}
