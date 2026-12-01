@@ -1,8 +1,8 @@
 # Dota 2 Pro Scene Analytics
 
 A portfolio project that turns professional Dota 2 tournament data into
-analysis: hero meta, team form, draft-based win prediction, and a
-patch-notes RAG assistant.
+analysis: hero meta, team form, draft-based win prediction, a
+patch-notes RAG assistant, and Elo + Monte Carlo tournament prediction.
 
 Data comes from the free [OpenDota API](https://docs.opendota.com/) — no API
 key required for the endpoints used here.
@@ -90,6 +90,73 @@ is decent but imperfect — near-identical names (Black King Bar vs Monkey
 King Bar) can outrank the exact item. That is an embedding-model limit,
 not a pipeline bug, and it is exactly the kind of thing the Gemini
 embedding backend improves.
+
+## Phase 4 — DreamLeague team winner prediction (done)
+
+Predicts the next DreamLeague tournament before it starts: team Elo
+ratings from recent pro play, then a Monte Carlo simulation of the actual
+tournament format.
+
+**The tournament.** DreamLeague Season 30, online (Europe),
+2–13 December 2026, 24 teams, $750,000 — the next DreamLeague after
+1 Dec 2026. Format: a six-round Swiss stage (all series Bo3, top 8
+advance) into an 8-team double-elimination playoff (Bo3, Bo5 grand
+final). All 24 participants were confirmed before the start (15 invited,
+6 via closed qualifiers, and CyberHero, IC x Insanity and Froglings via
+Division 2 Series 5; HULIGANI took a fourth slot after ESL revoked
+Astra Invicta's invitation over roster changes). Tournament facts were
+verified on 1 Dec 2026 from ESL's published field as reported by
+multiple outlets mirroring Liquipedia data — the Liquipedia page itself
+returned HTTP 403 from this network, so details were cross-checked
+across sources instead of read from a single page.
+
+- `src/fetch_team_matches.py` pulls league matches with team ids from
+  the OpenDota Explorer API for the last ~180 days into the
+  `team_matches` table (**3,148 games**, 447 teams).
+- `src/team_ratings.py` computes Elo ratings (start 1500, K = 32,
+  per game, chronological) plus match counts and recent-form win rates,
+  and writes `models/team_ratings.json`. One name merge is applied:
+  PARIVISION played The International 2026 as "TEAM VISION", so those
+  games count for PARIVISION.
+- `src/predict_tournament.py` turns Elo into win probabilities
+  (P(A beats B) = 1 / (1 + 10^(−(Ra−Rb)/400))), derives series
+  probabilities for Bo3/Bo5, and simulates the full tournament
+  **10,000 times**, writing `models/dreamleague_prediction.json` with
+  title odds, playoff/top-4 probabilities, expected and most likely
+  placements, and a Bo3 head-to-head matrix for the eight highest-rated
+  teams. The dashboard's "DreamLeague Prediction" section renders that
+  snapshot.
+
+```bash
+python src/fetch_team_matches.py   # refresh team_matches (optional)
+python src/team_ratings.py         # rebuild models/team_ratings.json
+python src/predict_tournament.py   # ratings, odds table, snapshot JSON
+```
+
+**Top title favorites (1 Dec 2026 snapshot):** Team Yandex 29.2%,
+Team Liquid 24.0%, Team Spirit 23.2%, PARIVISION 16.1% — then a long
+tail (everyone else ≤ 1.5%).
+
+**Assumptions.** No official Swiss draw/fixtures were published yet, so
+there are no fixed fixtures to predict: round 1 pairings are drawn at
+random, later rounds pair teams on equal records (ordered by Buchholz,
+then Elo) avoiding rematches where a simple swap allows it. Final Swiss
+ranking is wins → Buchholz → Elo; ESL's play-in tiebreaker bracket for
+the last playoff seed is not simulated. Playoff seeding assumes the
+standard 1v8 / 4v5 / 2v7 / 3v6 layout and no grand-final bracket reset.
+Team Tidebound and RISE have no team-id league matches in the 180-day
+window, so they enter at the 1500 default Elo and are flagged
+`no_data`.
+
+**Honest limits.** The ratings only see recent league results — not
+roster changes after the window, ping/region effects, or current patch
+form — and some teams have small samples (Team Resilience 38 games,
+DO KONCA 17). Elo differences compress a whole series into one number,
+and the simulation's favorites reflect that: the top four hold ~92% of
+the title probability, which says as much about the model as about the
+teams. Treat every number as a model estimate, never a certainty — the
+Phase 2 draft model, trained on far more data, only reached 52.7%
+accuracy.
 
 ## Notes
 
