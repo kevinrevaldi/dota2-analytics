@@ -1,21 +1,27 @@
-"""Dota 2 Pro Meta Dashboard — Phase 1 of the dota2-analytics portfolio.
+"""Dota 2 Pro Meta Dashboard — dota2-analytics portfolio.
 
 Reads data/dota2.db (built by src/build_db.py from OpenDota snapshots) and
 shows: current pro hero meta (pick/ban), pro win rates, tournament coverage
-and team form over the tracked professional matches.
+and team form over the tracked professional matches. The last section shows
+the Phase 4 DreamLeague Season 30 prediction from the committed snapshot
+models/dreamleague_prediction.json (Elo ratings + Monte Carlo simulation,
+see src/predict_tournament.py).
 
 Run:  streamlit run app/dashboard.py
 """
 
 from __future__ import annotations
 
+import json
 import sqlite3
 from pathlib import Path
 
 import pandas as pd
 import streamlit as st
 
-DB_PATH = Path(__file__).resolve().parent.parent / "data" / "dota2.db"
+ROOT = Path(__file__).resolve().parent.parent
+DB_PATH = ROOT / "data" / "dota2.db"
+PREDICTION_PATH = ROOT / "models" / "dreamleague_prediction.json"
 
 st.set_page_config(page_title="Dota 2 Pro Meta Dashboard", layout="wide")
 
@@ -98,3 +104,43 @@ st.dataframe(
                      "dire_name": "dire", "duration_min": "duration (min)"}),
     width="stretch", hide_index=True,
 )
+
+# --- DreamLeague prediction (Phase 4) --------------------------------------
+st.header("DreamLeague Prediction")
+if PREDICTION_PATH.exists():
+    pred = json.loads(PREDICTION_PATH.read_text())
+    tour = pred["tournament"]
+    st.subheader(f"{tour['name']} — {tour['dates']}")
+    st.caption(
+        f"{tour['location']} · Prize pool ${tour['prize_pool_usd']:,} · "
+        f"{tour['format']} · {pred['simulations']:,} Monte Carlo simulations "
+        "on Elo ratings from the last ~180 days of pro matches. "
+        "Probabilities are model estimates, not certainties."
+    )
+    pred_df = pd.DataFrame(pred["teams"])
+    pred_df["title %"] = (pred_df["title_prob"] * 100).round(1)
+    pred_df["playoffs %"] = (pred_df["playoff_prob"] * 100).round(1)
+    pred_df["top 4 %"] = (pred_df["top4_prob"] * 100).round(1)
+    pred_df["win %"] = (pred_df["win_rate"] * 100).round(1)
+    pred_df["recent win %"] = (pred_df["recent_win_rate"] * 100).round(1)
+    st.bar_chart(pred_df.head(10).set_index("team")["title %"])
+    st.dataframe(
+        pred_df[["team", "elo", "matches", "win %", "recent win %",
+                  "title %", "playoffs %", "top 4 %",
+                  "expected_placement", "most_likely_placement"]]
+        .rename(columns={"elo": "Elo", "matches": "games",
+                         "expected_placement": "expected place",
+                         "most_likely_placement": "most likely place"}),
+        width="stretch", hide_index=True,
+    )
+    st.caption(
+        "Placement 5 = 5th-6th and 7 = 7th-8th (shared playoff placements). "
+        "Teams flagged in the JSON snapshot with no_data (Team Tidebound, "
+        "RISE) had no team-id league matches in the rating window and enter "
+        "at the 1500 default Elo."
+    )
+    h2h = pd.DataFrame(pred["head_to_head_bo3_top8"]).T
+    st.subheader("Head-to-head: Bo3 series win probability (top 8 by Elo)")
+    st.dataframe((h2h * 100).round(1), width="stretch")
+else:
+    st.info("Prediction snapshot not found — run src/predict_tournament.py.")
