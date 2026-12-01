@@ -1,0 +1,3577 @@
+{
+  "method": "Elo, start 1500, K=32, per game, chronological order",
+  "source_table": "team_matches (OpenDota Explorer, league matches with team ids, last ~180 days)",
+  "matches_processed": 3148,
+  "window_start": 1780565991,
+  "window_end": 1795987422,
+  "teams": [
+    {
+      "team": "Team Yandex",
+      "elo": 1810.9,
+      "matches": 130,
+      "wins": 91,
+      "win_rate": 0.7,
+      "recent_win_rate": 0.6
+    },
+    {
+      "team": "Team Spirit",
+      "elo": 1800.1,
+      "matches": 113,
+      "wins": 76,
+      "win_rate": 0.673,
+      "recent_win_rate": 0.65
+    },
+    {
+      "team": "Team Liquid",
+      "elo": 1798.3,
+      "matches": 113,
+      "wins": 63,
+      "win_rate": 0.558,
+      "recent_win_rate": 0.7
+    },
+    {
+      "team": "PARIVISION",
+      "elo": 1779.6,
+      "matches": 119,
+      "wins": 84,
+      "win_rate": 0.706,
+      "recent_win_rate": 0.65
+    },
+    {
+      "team": "1win",
+      "elo": 1691.2,
+      "matches": 92,
+      "wins": 46,
+      "win_rate": 0.5,
+      "recent_win_rate": 0.6
+    },
+    {
+      "team": "Natus Vincere",
+      "elo": 1685.1,
+      "matches": 82,
+      "wins": 57,
+      "win_rate": 0.695,
+      "recent_win_rate": 0.6
+    },
+    {
+      "team": "CyberHero",
+      "elo": 1675.4,
+      "matches": 92,
+      "wins": 54,
+      "win_rate": 0.587,
+      "recent_win_rate": 0.55
+    },
+    {
+      "team": "Aurora Gaming",
+      "elo": 1670.3,
+      "matches": 95,
+      "wins": 52,
+      "win_rate": 0.547,
+      "recent_win_rate": 0.4
+    },
+    {
+      "team": "Team Resilience",
+      "elo": 1664.5,
+      "matches": 38,
+      "wins": 26,
+      "win_rate": 0.684,
+      "recent_win_rate": 0.7
+    },
+    {
+      "team": "GamerLegion",
+      "elo": 1658.2,
+      "matches": 134,
+      "wins": 68,
+      "win_rate": 0.507,
+      "recent_win_rate": 0.45
+    },
+    {
+      "team": "Inner Circle x Insanity",
+      "elo": 1646.8,
+      "matches": 96,
+      "wins": 53,
+      "win_rate": 0.552,
+      "recent_win_rate": 0.65
+    },
+    {
+      "team": "Royal Bear",
+      "elo": 1628.0,
+      "matches": 12,
+      "wins": 11,
+      "win_rate": 0.917,
+      "recent_win_rate": 0.917
+    },
+    {
+      "team": "Klim Sani4",
+      "elo": 1627.0,
+      "matches": 41,
+      "wins": 30,
+      "win_rate": 0.732,
+      "recent_win_rate": 0.55
+    },
+    {
+      "team": "Team Cake",
+      "elo": 1625.8,
+      "matches": 22,
+      "wins": 15,
+      "win_rate": 0.682,
+      "recent_win_rate": 0.7
+    },
+    {
+      "team": "Team Nyx",
+      "elo": 1617.1,
+      "matches": 17,
+      "wins": 13,
+      "win_rate": 0.765,
+      "recent_win_rate": 0.765
+    },
+    {
+      "team": "OG",
+      "elo": 1615.8,
+      "matches": 97,
+      "wins": 49,
+      "win_rate": 0.505,
+      "recent_win_rate": 0.4
+    },
+    {
+      "team": "Nigma Galaxy ",
+      "elo": 1615.6,
+      "matches": 49,
+      "wins": 29,
+      "win_rate": 0.592,
+      "recent_win_rate": 0.6
+    },
+    {
+      "team": "Team South Africa",
+      "elo": 1614.3,
+      "matches": 8,
+      "wins": 8,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "Froglings",
+      "elo": 1612.2,
+      "matches": 52,
+      "wins": 32,
+      "win_rate": 0.615,
+      "recent_win_rate": 0.45
+    },
+    {
+      "team": "Team Falcons",
+      "elo": 1603.4,
+      "matches": 57,
+      "wins": 34,
+      "win_rate": 0.596,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "Lunar Vibes",
+      "elo": 1598.2,
+      "matches": 27,
+      "wins": 19,
+      "win_rate": 0.704,
+      "recent_win_rate": 0.7
+    },
+    {
+      "team": "Lebanon",
+      "elo": 1596.8,
+      "matches": 6,
+      "wins": 6,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "Xtreme Gaming",
+      "elo": 1595.4,
+      "matches": 64,
+      "wins": 31,
+      "win_rate": 0.484,
+      "recent_win_rate": 0.45
+    },
+    {
+      "team": "LGD Gaming",
+      "elo": 1592.8,
+      "matches": 120,
+      "wins": 61,
+      "win_rate": 0.508,
+      "recent_win_rate": 0.45
+    },
+    {
+      "team": "Yellow Submarine",
+      "elo": 1589.7,
+      "matches": 93,
+      "wins": 55,
+      "win_rate": 0.591,
+      "recent_win_rate": 0.35
+    },
+    {
+      "team": "Great Britain",
+      "elo": 1588.0,
+      "matches": 12,
+      "wins": 9,
+      "win_rate": 0.75,
+      "recent_win_rate": 0.75
+    },
+    {
+      "team": "Cuba",
+      "elo": 1585.4,
+      "matches": 13,
+      "wins": 10,
+      "win_rate": 0.769,
+      "recent_win_rate": 0.769
+    },
+    {
+      "team": "Gorgc Team",
+      "elo": 1583.2,
+      "matches": 18,
+      "wins": 12,
+      "win_rate": 0.667,
+      "recent_win_rate": 0.667
+    },
+    {
+      "team": "Kyrgyzstan",
+      "elo": 1582.2,
+      "matches": 11,
+      "wins": 8,
+      "win_rate": 0.727,
+      "recent_win_rate": 0.727
+    },
+    {
+      "team": "Canada",
+      "elo": 1581.5,
+      "matches": 7,
+      "wins": 6,
+      "win_rate": 0.857,
+      "recent_win_rate": 0.857
+    },
+    {
+      "team": "Daxak Club",
+      "elo": 1581.5,
+      "matches": 6,
+      "wins": 6,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "Czech Republic",
+      "elo": 1581.1,
+      "matches": 7,
+      "wins": 6,
+      "win_rate": 0.857,
+      "recent_win_rate": 0.857
+    },
+    {
+      "team": "GREECE",
+      "elo": 1579.3,
+      "matches": 11,
+      "wins": 8,
+      "win_rate": 0.727,
+      "recent_win_rate": 0.727
+    },
+    {
+      "team": "LEGION",
+      "elo": 1577.9,
+      "matches": 69,
+      "wins": 34,
+      "win_rate": 0.493,
+      "recent_win_rate": 0.4
+    },
+    {
+      "team": "Team Finland",
+      "elo": 1577.8,
+      "matches": 7,
+      "wins": 6,
+      "win_rate": 0.857,
+      "recent_win_rate": 0.857
+    },
+    {
+      "team": "Ecuador",
+      "elo": 1572.8,
+      "matches": 11,
+      "wins": 8,
+      "win_rate": 0.727,
+      "recent_win_rate": 0.727
+    },
+    {
+      "team": "HULIGANI",
+      "elo": 1569.6,
+      "matches": 106,
+      "wins": 54,
+      "win_rate": 0.509,
+      "recent_win_rate": 0.55
+    },
+    {
+      "team": "T\u00fcrkiye",
+      "elo": 1569.1,
+      "matches": 15,
+      "wins": 10,
+      "win_rate": 0.667,
+      "recent_win_rate": 0.667
+    },
+    {
+      "team": "TEAM GRIND",
+      "elo": 1567.8,
+      "matches": 17,
+      "wins": 11,
+      "win_rate": 0.647,
+      "recent_win_rate": 0.647
+    },
+    {
+      "team": "Iron Wing",
+      "elo": 1567.7,
+      "matches": 21,
+      "wins": 11,
+      "win_rate": 0.524,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "Peru",
+      "elo": 1565.1,
+      "matches": 4,
+      "wins": 4,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "Team Daxak",
+      "elo": 1565.0,
+      "matches": 20,
+      "wins": 13,
+      "win_rate": 0.65,
+      "recent_win_rate": 0.65
+    },
+    {
+      "team": "Nethercore",
+      "elo": 1563.7,
+      "matches": 24,
+      "wins": 16,
+      "win_rate": 0.667,
+      "recent_win_rate": 0.6
+    },
+    {
+      "team": "\u8f6f\u67ff\u5b50\u4eba\u8eab\u610f\u5916\u9971\u9669",
+      "elo": 1561.8,
+      "matches": 8,
+      "wins": 6,
+      "win_rate": 0.75,
+      "recent_win_rate": 0.75
+    },
+    {
+      "team": "Rostikfacekid Club",
+      "elo": 1560.8,
+      "matches": 4,
+      "wins": 4,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "Mongolia",
+      "elo": 1559.8,
+      "matches": 4,
+      "wins": 4,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "Team Boris",
+      "elo": 1558.9,
+      "matches": 19,
+      "wins": 11,
+      "win_rate": 0.579,
+      "recent_win_rate": 0.579
+    },
+    {
+      "team": "Georgia",
+      "elo": 1556.7,
+      "matches": 12,
+      "wins": 8,
+      "win_rate": 0.667,
+      "recent_win_rate": 0.667
+    },
+    {
+      "team": "Team Nemesis",
+      "elo": 1554.7,
+      "matches": 65,
+      "wins": 30,
+      "win_rate": 0.462,
+      "recent_win_rate": 0.35
+    },
+    {
+      "team": "Blasterbl",
+      "elo": 1553.6,
+      "matches": 18,
+      "wins": 11,
+      "win_rate": 0.611,
+      "recent_win_rate": 0.611
+    },
+    {
+      "team": "Team Revenant",
+      "elo": 1550.1,
+      "matches": 8,
+      "wins": 6,
+      "win_rate": 0.75,
+      "recent_win_rate": 0.75
+    },
+    {
+      "team": "Night Force",
+      "elo": 1549.6,
+      "matches": 20,
+      "wins": 12,
+      "win_rate": 0.6,
+      "recent_win_rate": 0.6
+    },
+    {
+      "team": "BoomBoys",
+      "elo": 1548.7,
+      "matches": 3,
+      "wins": 3,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "GLYPH",
+      "elo": 1548.2,
+      "matches": 22,
+      "wins": 12,
+      "win_rate": 0.545,
+      "recent_win_rate": 0.55
+    },
+    {
+      "team": "Silent Shadows",
+      "elo": 1547.7,
+      "matches": 4,
+      "wins": 4,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "Rune Eaters",
+      "elo": 1547.7,
+      "matches": 47,
+      "wins": 24,
+      "win_rate": 0.511,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "Team Lynx",
+      "elo": 1547.6,
+      "matches": 82,
+      "wins": 47,
+      "win_rate": 0.573,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "Vitality Warriors",
+      "elo": 1546.0,
+      "matches": 15,
+      "wins": 9,
+      "win_rate": 0.6,
+      "recent_win_rate": 0.6
+    },
+    {
+      "team": "ANBU DIVISION ",
+      "elo": 1544.7,
+      "matches": 3,
+      "wins": 3,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "Silent killer",
+      "elo": 1544.2,
+      "matches": 13,
+      "wins": 8,
+      "win_rate": 0.615,
+      "recent_win_rate": 0.615
+    },
+    {
+      "team": "Moonwalkers",
+      "elo": 1543.5,
+      "matches": 12,
+      "wins": 8,
+      "win_rate": 0.667,
+      "recent_win_rate": 0.667
+    },
+    {
+      "team": "DARKNESS GAMING",
+      "elo": 1541.0,
+      "matches": 11,
+      "wins": 7,
+      "win_rate": 0.636,
+      "recent_win_rate": 0.636
+    },
+    {
+      "team": "Team resilience",
+      "elo": 1538.3,
+      "matches": 15,
+      "wins": 8,
+      "win_rate": 0.533,
+      "recent_win_rate": 0.533
+    },
+    {
+      "team": "Team Philippines",
+      "elo": 1537.0,
+      "matches": 6,
+      "wins": 4,
+      "win_rate": 0.667,
+      "recent_win_rate": 0.667
+    },
+    {
+      "team": "Dominion",
+      "elo": 1536.5,
+      "matches": 2,
+      "wins": 2,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "PlayTime",
+      "elo": 1536.0,
+      "matches": 84,
+      "wins": 45,
+      "win_rate": 0.536,
+      "recent_win_rate": 0.4
+    },
+    {
+      "team": "Serbia",
+      "elo": 1534.3,
+      "matches": 10,
+      "wins": 6,
+      "win_rate": 0.6,
+      "recent_win_rate": 0.6
+    },
+    {
+      "team": "Nemiga Gaming",
+      "elo": 1533.4,
+      "matches": 104,
+      "wins": 47,
+      "win_rate": 0.452,
+      "recent_win_rate": 0.55
+    },
+    {
+      "team": "\u0410\u0413\u041f\u0417",
+      "elo": 1533.0,
+      "matches": 2,
+      "wins": 2,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "5vpotoke",
+      "elo": 1531.3,
+      "matches": 2,
+      "wins": 2,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "The Sacred Guard",
+      "elo": 1531.3,
+      "matches": 2,
+      "wins": 2,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "GATITOS DE TEMU",
+      "elo": 1531.3,
+      "matches": 2,
+      "wins": 2,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "Team King Potato",
+      "elo": 1530.7,
+      "matches": 17,
+      "wins": 10,
+      "win_rate": 0.588,
+      "recent_win_rate": 0.588
+    },
+    {
+      "team": "\u6d77\u5357\u6c34\u679c\u5927\u4ea8",
+      "elo": 1530.5,
+      "matches": 2,
+      "wins": 2,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "TeammateArena",
+      "elo": 1530.5,
+      "matches": 2,
+      "wins": 2,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "MightyGods",
+      "elo": 1530.5,
+      "matches": 2,
+      "wins": 2,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "F-150",
+      "elo": 1530.5,
+      "matches": 2,
+      "wins": 2,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "\u5764\u961f",
+      "elo": 1530.5,
+      "matches": 2,
+      "wins": 2,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "Team Invictus",
+      "elo": 1530.5,
+      "matches": 2,
+      "wins": 2,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "Ivory",
+      "elo": 1530.2,
+      "matches": 6,
+      "wins": 4,
+      "win_rate": 0.667,
+      "recent_win_rate": 0.667
+    },
+    {
+      "team": "Conventus Stellarum",
+      "elo": 1526.8,
+      "matches": 14,
+      "wins": 7,
+      "win_rate": 0.5,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "Estar Backs",
+      "elo": 1526.4,
+      "matches": 12,
+      "wins": 7,
+      "win_rate": 0.583,
+      "recent_win_rate": 0.583
+    },
+    {
+      "team": "HELLBEAR HEROES",
+      "elo": 1525.3,
+      "matches": 11,
+      "wins": 7,
+      "win_rate": 0.636,
+      "recent_win_rate": 0.636
+    },
+    {
+      "team": "Dawn Bulls",
+      "elo": 1525.2,
+      "matches": 44,
+      "wins": 25,
+      "win_rate": 0.568,
+      "recent_win_rate": 0.4
+    },
+    {
+      "team": "Elite Eclipse",
+      "elo": 1522.9,
+      "matches": 26,
+      "wins": 16,
+      "win_rate": 0.615,
+      "recent_win_rate": 0.55
+    },
+    {
+      "team": "Eye Gaming",
+      "elo": 1522.8,
+      "matches": 3,
+      "wins": 2,
+      "win_rate": 0.667,
+      "recent_win_rate": 0.667
+    },
+    {
+      "team": "LGD.Pinghu",
+      "elo": 1521.9,
+      "matches": 11,
+      "wins": 6,
+      "win_rate": 0.545,
+      "recent_win_rate": 0.545
+    },
+    {
+      "team": "Stariy_Bog Club",
+      "elo": 1520.8,
+      "matches": 7,
+      "wins": 4,
+      "win_rate": 0.571,
+      "recent_win_rate": 0.571
+    },
+    {
+      "team": "Wraiths",
+      "elo": 1520.3,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "Pipsqueak + 4",
+      "elo": 1519.6,
+      "matches": 39,
+      "wins": 20,
+      "win_rate": 0.513,
+      "recent_win_rate": 0.4
+    },
+    {
+      "team": "BETBOOM TEAM",
+      "elo": 1519.4,
+      "matches": 86,
+      "wins": 45,
+      "win_rate": 0.523,
+      "recent_win_rate": 0.3
+    },
+    {
+      "team": "Zero Tenacity",
+      "elo": 1519.1,
+      "matches": 114,
+      "wins": 61,
+      "win_rate": 0.535,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "Team Virsatus",
+      "elo": 1518.8,
+      "matches": 13,
+      "wins": 7,
+      "win_rate": 0.538,
+      "recent_win_rate": 0.538
+    },
+    {
+      "team": "Myanmar",
+      "elo": 1518.7,
+      "matches": 10,
+      "wins": 6,
+      "win_rate": 0.6,
+      "recent_win_rate": 0.6
+    },
+    {
+      "team": "Xipto",
+      "elo": 1518.7,
+      "matches": 48,
+      "wins": 26,
+      "win_rate": 0.542,
+      "recent_win_rate": 0.45
+    },
+    {
+      "team": "VooDooSh Club",
+      "elo": 1518.2,
+      "matches": 6,
+      "wins": 4,
+      "win_rate": 0.667,
+      "recent_win_rate": 0.667
+    },
+    {
+      "team": "Cresent",
+      "elo": 1517.3,
+      "matches": 3,
+      "wins": 2,
+      "win_rate": 0.667,
+      "recent_win_rate": 0.667
+    },
+    {
+      "team": "Teiko",
+      "elo": 1516.8,
+      "matches": 10,
+      "wins": 5,
+      "win_rate": 0.5,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "\u041e\u0433\u0443\u0437\u043a\u0438",
+      "elo": 1516.8,
+      "matches": 3,
+      "wins": 2,
+      "win_rate": 0.667,
+      "recent_win_rate": 0.667
+    },
+    {
+      "team": "KUKUYS",
+      "elo": 1516.7,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "tungtungtungSutul",
+      "elo": 1516.7,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "Gatitos Persas",
+      "elo": 1516.7,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "PSG.LGD",
+      "elo": 1516.7,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "\u0423\u0417\u041d\u0418\u041a\u0418 \u0414\u0416\u041e\u041a\u0415\u0420\u0413\u0415",
+      "elo": 1516.6,
+      "matches": 3,
+      "wins": 2,
+      "win_rate": 0.667,
+      "recent_win_rate": 0.667
+    },
+    {
+      "team": "Rangoon",
+      "elo": 1516.0,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "GOD SYSTEM",
+      "elo": 1516.0,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "OwNing ProS DaiLy",
+      "elo": 1516.0,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "WW \u0437\u0430\u0432\u043e\u0437\u0438\u043a 67 ",
+      "elo": 1516.0,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "Dead\u6b7bInside\u2764",
+      "elo": 1516.0,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "PINGUITA DE KEVIN",
+      "elo": 1516.0,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "LOS 5 ORIGINALES",
+      "elo": 1516.0,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "KCHUDOS FC",
+      "elo": 1516.0,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "LOS MAS FIELES",
+      "elo": 1516.0,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "THE MASK",
+      "elo": 1516.0,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "Arch Esports",
+      "elo": 1516.0,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "COROTO MAFIA",
+      "elo": 1516.0,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "Ghost Terror",
+      "elo": 1516.0,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "TEAM REBELACION",
+      "elo": 1516.0,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "Los InValidos",
+      "elo": 1516.0,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "CUYOS",
+      "elo": 1516.0,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "Devil Mind",
+      "elo": 1516.0,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "WhiteCoffe",
+      "elo": 1516.0,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "LOS BAJE DE PEPA",
+      "elo": 1516.0,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "Drafteando Borrachos",
+      "elo": 1516.0,
+      "matches": 3,
+      "wins": 2,
+      "win_rate": 0.667,
+      "recent_win_rate": 0.667
+    },
+    {
+      "team": "SHINFU.'s party",
+      "elo": 1516.0,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "For Motita",
+      "elo": 1516.0,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "The Blacklist",
+      "elo": 1516.0,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "UNDERSIDE",
+      "elo": 1516.0,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "DRAGON BLOOD",
+      "elo": 1516.0,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "OnlyGuapos",
+      "elo": 1516.0,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "Tonight War",
+      "elo": 1516.0,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "Aurum",
+      "elo": 1516.0,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "g\u6843\u80e1\u52aa\u68d2o",
+      "elo": 1516.0,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "Party 2 play JUNIOR",
+      "elo": 1516.0,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "vetements",
+      "elo": 1516.0,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "Team Scorpio",
+      "elo": 1516.0,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "Dragon's Breath",
+      "elo": 1516.0,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "\u53ef\u53efii",
+      "elo": 1516.0,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "5vPotoke",
+      "elo": 1516.0,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "Team Refuser",
+      "elo": 1515.7,
+      "matches": 9,
+      "wins": 5,
+      "win_rate": 0.556,
+      "recent_win_rate": 0.556
+    },
+    {
+      "team": "porebrik",
+      "elo": 1515.3,
+      "matches": 3,
+      "wins": 2,
+      "win_rate": 0.667,
+      "recent_win_rate": 0.667
+    },
+    {
+      "team": "Party 2 play",
+      "elo": 1515.3,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "Fanatic",
+      "elo": 1515.2,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "CHIDORI STORM",
+      "elo": 1514.6,
+      "matches": 3,
+      "wins": 2,
+      "win_rate": 0.667,
+      "recent_win_rate": 0.667
+    },
+    {
+      "team": "Bolivia ",
+      "elo": 1514.6,
+      "matches": 9,
+      "wins": 5,
+      "win_rate": 0.556,
+      "recent_win_rate": 0.556
+    },
+    {
+      "team": "CRYSTALIS #1",
+      "elo": 1514.6,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "Rostik Team",
+      "elo": 1514.5,
+      "matches": 16,
+      "wins": 9,
+      "win_rate": 0.562,
+      "recent_win_rate": 0.562
+    },
+    {
+      "team": "Los Guillermitos",
+      "elo": 1513.8,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": ".",
+      "elo": 1513.2,
+      "matches": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "recent_win_rate": 1.0
+    },
+    {
+      "team": "Team Madagascar",
+      "elo": 1512.3,
+      "matches": 8,
+      "wins": 4,
+      "win_rate": 0.5,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "\u8d85\u8010\u78e8",
+      "elo": 1511.9,
+      "matches": 3,
+      "wins": 2,
+      "win_rate": 0.667,
+      "recent_win_rate": 0.667
+    },
+    {
+      "team": "Team Saudi Arabia",
+      "elo": 1511.9,
+      "matches": 9,
+      "wins": 5,
+      "win_rate": 0.556,
+      "recent_win_rate": 0.556
+    },
+    {
+      "team": "Team Hungary",
+      "elo": 1510.8,
+      "matches": 9,
+      "wins": 5,
+      "win_rate": 0.556,
+      "recent_win_rate": 0.556
+    },
+    {
+      "team": "Team Uzbekistan",
+      "elo": 1510.8,
+      "matches": 9,
+      "wins": 5,
+      "win_rate": 0.556,
+      "recent_win_rate": 0.556
+    },
+    {
+      "team": "Ice Cream Men",
+      "elo": 1510.8,
+      "matches": 5,
+      "wins": 3,
+      "win_rate": 0.6,
+      "recent_win_rate": 0.6
+    },
+    {
+      "team": "Team Belgium",
+      "elo": 1510.7,
+      "matches": 12,
+      "wins": 6,
+      "win_rate": 0.5,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "stariy_bog Team",
+      "elo": 1510.6,
+      "matches": 26,
+      "wins": 13,
+      "win_rate": 0.5,
+      "recent_win_rate": 0.55
+    },
+    {
+      "team": "Team Estonia",
+      "elo": 1510.5,
+      "matches": 3,
+      "wins": 2,
+      "win_rate": 0.667,
+      "recent_win_rate": 0.667
+    },
+    {
+      "team": "Dark Rebellion",
+      "elo": 1510.4,
+      "matches": 27,
+      "wins": 14,
+      "win_rate": 0.519,
+      "recent_win_rate": 0.55
+    },
+    {
+      "team": "Stray Club",
+      "elo": 1510.0,
+      "matches": 3,
+      "wins": 2,
+      "win_rate": 0.667,
+      "recent_win_rate": 0.667
+    },
+    {
+      "team": "Cloud Dawning",
+      "elo": 1509.9,
+      "matches": 9,
+      "wins": 5,
+      "win_rate": 0.556,
+      "recent_win_rate": 0.556
+    },
+    {
+      "team": "Astra Invicta",
+      "elo": 1509.6,
+      "matches": 22,
+      "wins": 7,
+      "win_rate": 0.318,
+      "recent_win_rate": 0.35
+    },
+    {
+      "team": "Team France",
+      "elo": 1509.5,
+      "matches": 13,
+      "wins": 7,
+      "win_rate": 0.538,
+      "recent_win_rate": 0.538
+    },
+    {
+      "team": "Team Bored",
+      "elo": 1509.1,
+      "matches": 7,
+      "wins": 4,
+      "win_rate": 0.571,
+      "recent_win_rate": 0.571
+    },
+    {
+      "team": "LATVIA",
+      "elo": 1507.9,
+      "matches": 11,
+      "wins": 6,
+      "win_rate": 0.545,
+      "recent_win_rate": 0.545
+    },
+    {
+      "team": "Nix Team",
+      "elo": 1507.3,
+      "matches": 15,
+      "wins": 8,
+      "win_rate": 0.533,
+      "recent_win_rate": 0.533
+    },
+    {
+      "team": "Virtus.pro",
+      "elo": 1506.5,
+      "matches": 25,
+      "wins": 12,
+      "win_rate": 0.48,
+      "recent_win_rate": 0.45
+    },
+    {
+      "team": "Team Romania",
+      "elo": 1506.4,
+      "matches": 8,
+      "wins": 4,
+      "win_rate": 0.5,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "Team Nigeria",
+      "elo": 1506.2,
+      "matches": 11,
+      "wins": 6,
+      "win_rate": 0.545,
+      "recent_win_rate": 0.545
+    },
+    {
+      "team": "ALOHADANCE Team",
+      "elo": 1506.1,
+      "matches": 16,
+      "wins": 8,
+      "win_rate": 0.5,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "Team Pakistan",
+      "elo": 1505.9,
+      "matches": 6,
+      "wins": 3,
+      "win_rate": 0.5,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "Team Iran",
+      "elo": 1504.5,
+      "matches": 10,
+      "wins": 5,
+      "win_rate": 0.5,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "TEAM YBN",
+      "elo": 1504.1,
+      "matches": 17,
+      "wins": 8,
+      "win_rate": 0.471,
+      "recent_win_rate": 0.471
+    },
+    {
+      "team": "\u6cd5\u5f0f\u53ef\u9882\u86cb\u631e",
+      "elo": 1503.7,
+      "matches": 6,
+      "wins": 3,
+      "win_rate": 0.5,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "Korb3n Team",
+      "elo": 1503.5,
+      "matches": 10,
+      "wins": 5,
+      "win_rate": 0.5,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "Red Hot Chili Pibble",
+      "elo": 1502.9,
+      "matches": 6,
+      "wins": 3,
+      "win_rate": 0.5,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "Lu Lu Aung Enjoyer",
+      "elo": 1501.3,
+      "matches": 4,
+      "wins": 2,
+      "win_rate": 0.5,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "Germans Dorfers",
+      "elo": 1500.7,
+      "matches": 2,
+      "wins": 1,
+      "win_rate": 0.5,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "PODNEBESNYA PRIME",
+      "elo": 1500.7,
+      "matches": 2,
+      "wins": 1,
+      "win_rate": 0.5,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "Algeria",
+      "elo": 1500.3,
+      "matches": 8,
+      "wins": 4,
+      "win_rate": 0.5,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "\u4e0d\u5403\u7d20",
+      "elo": 1500.2,
+      "matches": 6,
+      "wins": 3,
+      "win_rate": 0.5,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "The Bot^$",
+      "elo": 1500.1,
+      "matches": 31,
+      "wins": 16,
+      "win_rate": 0.516,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "MakeevkaTeam",
+      "elo": 1500.0,
+      "matches": 2,
+      "wins": 1,
+      "win_rate": 0.5,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "\u041f\u043e\u0432\u043e\u043b\u0436\u0441\u043a\u0438\u0439 \u0431\u0430\u043d\u043a",
+      "elo": 1499.3,
+      "matches": 2,
+      "wins": 1,
+      "win_rate": 0.5,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "Haters Verusya",
+      "elo": 1499.3,
+      "matches": 2,
+      "wins": 1,
+      "win_rate": 0.5,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "Shadow Dance",
+      "elo": 1499.3,
+      "matches": 2,
+      "wins": 1,
+      "win_rate": 0.5,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "Amaru",
+      "elo": 1499.3,
+      "matches": 2,
+      "wins": 1,
+      "win_rate": 0.5,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "Condor Reborn",
+      "elo": 1499.3,
+      "matches": 2,
+      "wins": 1,
+      "win_rate": 0.5,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "INFERYX",
+      "elo": 1499.2,
+      "matches": 2,
+      "wins": 1,
+      "win_rate": 0.5,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "Costa Rica",
+      "elo": 1499.1,
+      "matches": 8,
+      "wins": 4,
+      "win_rate": 0.5,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "Team Thailand",
+      "elo": 1498.9,
+      "matches": 10,
+      "wins": 5,
+      "win_rate": 0.5,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "Bot 5 yout",
+      "elo": 1498.8,
+      "matches": 4,
+      "wins": 2,
+      "win_rate": 0.5,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "\u6b7b\u4ea1\u4e4b\u62f3",
+      "elo": 1498.6,
+      "matches": 2,
+      "wins": 1,
+      "win_rate": 0.5,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "\u6c64\u81e3\u4e00\u54c1",
+      "elo": 1498.5,
+      "matches": 2,
+      "wins": 1,
+      "win_rate": 0.5,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "4 Anchors + Ilmeria",
+      "elo": 1498.3,
+      "matches": 9,
+      "wins": 4,
+      "win_rate": 0.444,
+      "recent_win_rate": 0.444
+    },
+    {
+      "team": "Cooman Club",
+      "elo": 1497.6,
+      "matches": 4,
+      "wins": 2,
+      "win_rate": 0.5,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "full chamba",
+      "elo": 1497.0,
+      "matches": 4,
+      "wins": 2,
+      "win_rate": 0.5,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "Pibbles Corp.",
+      "elo": 1495.5,
+      "matches": 24,
+      "wins": 13,
+      "win_rate": 0.542,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "RE ARISE",
+      "elo": 1495.0,
+      "matches": 44,
+      "wins": 23,
+      "win_rate": 0.523,
+      "recent_win_rate": 0.45
+    },
+    {
+      "team": "\u0413\u0430\u0437\u0438\u043a\u0438",
+      "elo": 1494.9,
+      "matches": 4,
+      "wins": 2,
+      "win_rate": 0.5,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "SALCHIPAPA",
+      "elo": 1494.7,
+      "matches": 4,
+      "wins": 2,
+      "win_rate": 0.5,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "Rebeldes",
+      "elo": 1494.7,
+      "matches": 19,
+      "wins": 9,
+      "win_rate": 0.474,
+      "recent_win_rate": 0.474
+    },
+    {
+      "team": "DO KONCA",
+      "elo": 1494.6,
+      "matches": 17,
+      "wins": 5,
+      "win_rate": 0.294,
+      "recent_win_rate": 0.294
+    },
+    {
+      "team": "Wiser Warriors",
+      "elo": 1494.1,
+      "matches": 25,
+      "wins": 11,
+      "win_rate": 0.44,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "Level UP esports",
+      "elo": 1493.6,
+      "matches": 73,
+      "wins": 38,
+      "win_rate": 0.521,
+      "recent_win_rate": 0.4
+    },
+    {
+      "team": "1nter t1de",
+      "elo": 1493.6,
+      "matches": 2,
+      "wins": 1,
+      "win_rate": 0.5,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "4ikibamboni",
+      "elo": 1492.4,
+      "matches": 10,
+      "wins": 4,
+      "win_rate": 0.4,
+      "recent_win_rate": 0.4
+    },
+    {
+      "team": "Lindorfitos",
+      "elo": 1492.1,
+      "matches": 9,
+      "wins": 4,
+      "win_rate": 0.444,
+      "recent_win_rate": 0.444
+    },
+    {
+      "team": "Ilbirs Esports",
+      "elo": 1491.9,
+      "matches": 41,
+      "wins": 21,
+      "win_rate": 0.512,
+      "recent_win_rate": 0.45
+    },
+    {
+      "team": "Poor Rangers",
+      "elo": 1490.9,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Team TpaBoMaH",
+      "elo": 1488.9,
+      "matches": 9,
+      "wins": 4,
+      "win_rate": 0.444,
+      "recent_win_rate": 0.444
+    },
+    {
+      "team": "Cloud Rising",
+      "elo": 1488.7,
+      "matches": 23,
+      "wins": 10,
+      "win_rate": 0.435,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "Mentality Monsters",
+      "elo": 1488.5,
+      "matches": 19,
+      "wins": 9,
+      "win_rate": 0.474,
+      "recent_win_rate": 0.474
+    },
+    {
+      "team": "Rottweilas",
+      "elo": 1488.5,
+      "matches": 10,
+      "wins": 5,
+      "win_rate": 0.5,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "Team by_Owl",
+      "elo": 1488.3,
+      "matches": 9,
+      "wins": 4,
+      "win_rate": 0.444,
+      "recent_win_rate": 0.444
+    },
+    {
+      "team": "Imperial Power",
+      "elo": 1487.9,
+      "matches": 5,
+      "wins": 2,
+      "win_rate": 0.4,
+      "recent_win_rate": 0.4
+    },
+    {
+      "team": "KA4KANARSKIE CYXARIKI",
+      "elo": 1487.9,
+      "matches": 11,
+      "wins": 5,
+      "win_rate": 0.455,
+      "recent_win_rate": 0.455
+    },
+    {
+      "team": "LSG",
+      "elo": 1487.6,
+      "matches": 25,
+      "wins": 11,
+      "win_rate": 0.44,
+      "recent_win_rate": 0.4
+    },
+    {
+      "team": "Switzerland",
+      "elo": 1487.6,
+      "matches": 9,
+      "wins": 4,
+      "win_rate": 0.444,
+      "recent_win_rate": 0.444
+    },
+    {
+      "team": "Team Kenya",
+      "elo": 1487.2,
+      "matches": 7,
+      "wins": 3,
+      "win_rate": 0.429,
+      "recent_win_rate": 0.429
+    },
+    {
+      "team": "Team Nemesis Academy",
+      "elo": 1487.1,
+      "matches": 3,
+      "wins": 1,
+      "win_rate": 0.333,
+      "recent_win_rate": 0.333
+    },
+    {
+      "team": "Team Syntax",
+      "elo": 1486.8,
+      "matches": 5,
+      "wins": 2,
+      "win_rate": 0.4,
+      "recent_win_rate": 0.4
+    },
+    {
+      "team": "VP.Prodigy",
+      "elo": 1486.7,
+      "matches": 14,
+      "wins": 7,
+      "win_rate": 0.5,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "Nande+4",
+      "elo": 1486.7,
+      "matches": 3,
+      "wins": 1,
+      "win_rate": 0.333,
+      "recent_win_rate": 0.333
+    },
+    {
+      "team": "Execration",
+      "elo": 1486.1,
+      "matches": 46,
+      "wins": 21,
+      "win_rate": 0.457,
+      "recent_win_rate": 0.45
+    },
+    {
+      "team": "Angry Birds",
+      "elo": 1486.0,
+      "matches": 11,
+      "wins": 5,
+      "win_rate": 0.455,
+      "recent_win_rate": 0.455
+    },
+    {
+      "team": "Norge",
+      "elo": 1485.5,
+      "matches": 7,
+      "wins": 3,
+      "win_rate": 0.429,
+      "recent_win_rate": 0.429
+    },
+    {
+      "team": "Stormrage",
+      "elo": 1485.3,
+      "matches": 3,
+      "wins": 1,
+      "win_rate": 0.333,
+      "recent_win_rate": 0.333
+    },
+    {
+      "team": "Syria",
+      "elo": 1485.3,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "WhiteSails",
+      "elo": 1485.2,
+      "matches": 3,
+      "wins": 1,
+      "win_rate": 0.333,
+      "recent_win_rate": 0.333
+    },
+    {
+      "team": "kalmychata",
+      "elo": 1485.2,
+      "matches": 15,
+      "wins": 7,
+      "win_rate": 0.467,
+      "recent_win_rate": 0.467
+    },
+    {
+      "team": "Capibarbas",
+      "elo": 1484.8,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "ShIShUlI",
+      "elo": 1484.7,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Talanti dagestana",
+      "elo": 1484.7,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Zetta Games",
+      "elo": 1484.7,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "RIKO",
+      "elo": 1484.7,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Team Delta",
+      "elo": 1484.7,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Winter Squadron",
+      "elo": 1484.5,
+      "matches": 3,
+      "wins": 1,
+      "win_rate": 0.333,
+      "recent_win_rate": 0.333
+    },
+    {
+      "team": "Team P2hi",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "team squirt",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "\u041a\u043e\u0447\u0435\u0433\u0430\u0440\u044b",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "kal team",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Crystallis ",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Sixseven Team",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "DayDreams",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "322",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Ositos Tilteados",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "TEAM CAMEROON",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Team Portugal",
+      "elo": 1484.0,
+      "matches": 7,
+      "wins": 3,
+      "win_rate": 0.429,
+      "recent_win_rate": 0.429
+    },
+    {
+      "team": "HULIGANIFAKE",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "...",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "MODO PRIME ESPORTS",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "ewqeqweqweqqw",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Shakanagem",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "inkagaming",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "VIRTUS.PE",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "NEW START",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "INTI GAMING",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Virgenes for ever",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Los Chappers",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Cold BIood",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Gertocas' party",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "BemBoys",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Team Experience ",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Randon Sports",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "BeCool",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Los charmanders",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Team Winn",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "ACP GAMING",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "UnknownTeam",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Santiago + 4 burros",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Lan center V.P.",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "TU PRIMA DOTERA",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "ING FIELES",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "EGOISTO",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "True_Master",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Meraki Gaming",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "La Manada",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "OSESNOS FC",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "\u041b\u044f\u043b\u044c\u043a\u0430",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "The Fox Maids ",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Ode",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "\u8a00\u94b2",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Team Rakuzan",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "\u6211\u4e0d\u5ba3\u4f60",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "\u0427\u0443\u0431\u0440\u0438\u043a\u0438",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "\u041c\u0423\u0420\u041c\u0423\u0420",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Vasiliy TEAM",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "WW",
+      "elo": 1484.0,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "GIOR DOTA",
+      "elo": 1483.9,
+      "matches": 7,
+      "wins": 3,
+      "win_rate": 0.429,
+      "recent_win_rate": 0.429
+    },
+    {
+      "team": "Prey Predator",
+      "elo": 1483.9,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Flame Esports",
+      "elo": 1483.8,
+      "matches": 5,
+      "wins": 2,
+      "win_rate": 0.4,
+      "recent_win_rate": 0.4
+    },
+    {
+      "team": "Team Kosova",
+      "elo": 1483.8,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "DYNASTY",
+      "elo": 1483.7,
+      "matches": 23,
+      "wins": 12,
+      "win_rate": 0.522,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "LOS PERROS",
+      "elo": 1483.5,
+      "matches": 3,
+      "wins": 1,
+      "win_rate": 0.333,
+      "recent_win_rate": 0.333
+    },
+    {
+      "team": "Riftwalkers",
+      "elo": 1483.3,
+      "matches": 25,
+      "wins": 12,
+      "win_rate": 0.48,
+      "recent_win_rate": 0.45
+    },
+    {
+      "team": "Eva",
+      "elo": 1483.3,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "\u043f\u043e\u0432\u0435\u0440 \u0440\u0435\u043d\u0434\u0436\u0435\u0440\u0441",
+      "elo": 1483.3,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "The Bros",
+      "elo": 1483.3,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "focus team",
+      "elo": 1483.2,
+      "matches": 3,
+      "wins": 1,
+      "win_rate": 0.333,
+      "recent_win_rate": 0.333
+    },
+    {
+      "team": "The Last Titan",
+      "elo": 1483.0,
+      "matches": 24,
+      "wins": 11,
+      "win_rate": 0.458,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "CHILE",
+      "elo": 1482.9,
+      "matches": 7,
+      "wins": 3,
+      "win_rate": 0.429,
+      "recent_win_rate": 0.429
+    },
+    {
+      "team": "CrimsonSky",
+      "elo": 1482.7,
+      "matches": 10,
+      "wins": 4,
+      "win_rate": 0.4,
+      "recent_win_rate": 0.4
+    },
+    {
+      "team": "Nexus Gaming",
+      "elo": 1482.7,
+      "matches": 3,
+      "wins": 1,
+      "win_rate": 0.333,
+      "recent_win_rate": 0.333
+    },
+    {
+      "team": "Ravage Gaming",
+      "elo": 1482.2,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "INDIA",
+      "elo": 1482.1,
+      "matches": 7,
+      "wins": 3,
+      "win_rate": 0.429,
+      "recent_win_rate": 0.429
+    },
+    {
+      "team": "Croatia",
+      "elo": 1481.9,
+      "matches": 9,
+      "wins": 4,
+      "win_rate": 0.444,
+      "recent_win_rate": 0.444
+    },
+    {
+      "team": "Torn Reality",
+      "elo": 1481.8,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Israel",
+      "elo": 1481.7,
+      "matches": 7,
+      "wins": 3,
+      "win_rate": 0.429,
+      "recent_win_rate": 0.429
+    },
+    {
+      "team": "Team avice",
+      "elo": 1481.7,
+      "matches": 15,
+      "wins": 7,
+      "win_rate": 0.467,
+      "recent_win_rate": 0.467
+    },
+    {
+      "team": "LOS FANTASMAS",
+      "elo": 1481.7,
+      "matches": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Rostik999 Club",
+      "elo": 1480.6,
+      "matches": 5,
+      "wins": 2,
+      "win_rate": 0.4,
+      "recent_win_rate": 0.4
+    },
+    {
+      "team": "The Warriors",
+      "elo": 1477.9,
+      "matches": 12,
+      "wins": 5,
+      "win_rate": 0.417,
+      "recent_win_rate": 0.417
+    },
+    {
+      "team": "SHADOW DANCE ",
+      "elo": 1477.5,
+      "matches": 5,
+      "wins": 2,
+      "win_rate": 0.4,
+      "recent_win_rate": 0.4
+    },
+    {
+      "team": "animal",
+      "elo": 1477.3,
+      "matches": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "No Hoodwink",
+      "elo": 1477.2,
+      "matches": 16,
+      "wins": 7,
+      "win_rate": 0.438,
+      "recent_win_rate": 0.438
+    },
+    {
+      "team": "Vici Gaming",
+      "elo": 1477.1,
+      "matches": 66,
+      "wins": 33,
+      "win_rate": 0.5,
+      "recent_win_rate": 0.25
+    },
+    {
+      "team": "Team Stray",
+      "elo": 1476.0,
+      "matches": 12,
+      "wins": 5,
+      "win_rate": 0.417,
+      "recent_win_rate": 0.417
+    },
+    {
+      "team": "Hokori",
+      "elo": 1475.8,
+      "matches": 23,
+      "wins": 9,
+      "win_rate": 0.391,
+      "recent_win_rate": 0.4
+    },
+    {
+      "team": "The Bug",
+      "elo": 1473.1,
+      "matches": 6,
+      "wins": 2,
+      "win_rate": 0.333,
+      "recent_win_rate": 0.333
+    },
+    {
+      "team": "PTime",
+      "elo": 1473.0,
+      "matches": 10,
+      "wins": 4,
+      "win_rate": 0.4,
+      "recent_win_rate": 0.4
+    },
+    {
+      "team": "looking for org",
+      "elo": 1472.9,
+      "matches": 8,
+      "wins": 3,
+      "win_rate": 0.375,
+      "recent_win_rate": 0.375
+    },
+    {
+      "team": "Team Bald",
+      "elo": 1472.8,
+      "matches": 6,
+      "wins": 2,
+      "win_rate": 0.333,
+      "recent_win_rate": 0.333
+    },
+    {
+      "team": "Team 6seven",
+      "elo": 1472.3,
+      "matches": 3,
+      "wins": 1,
+      "win_rate": 0.333,
+      "recent_win_rate": 0.333
+    },
+    {
+      "team": "LV United",
+      "elo": 1471.8,
+      "matches": 28,
+      "wins": 13,
+      "win_rate": 0.464,
+      "recent_win_rate": 0.4
+    },
+    {
+      "team": "\u5144\u5f1fDOTA",
+      "elo": 1471.7,
+      "matches": 6,
+      "wins": 2,
+      "win_rate": 0.333,
+      "recent_win_rate": 0.333
+    },
+    {
+      "team": "LVL UP academy ",
+      "elo": 1471.2,
+      "matches": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Selva Esports ",
+      "elo": 1471.2,
+      "matches": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Team Azerbaijan",
+      "elo": 1470.7,
+      "matches": 6,
+      "wins": 2,
+      "win_rate": 0.333,
+      "recent_win_rate": 0.333
+    },
+    {
+      "team": "Kosovo Team",
+      "elo": 1470.4,
+      "matches": 4,
+      "wins": 1,
+      "win_rate": 0.25,
+      "recent_win_rate": 0.25
+    },
+    {
+      "team": "Argentina",
+      "elo": 1470.4,
+      "matches": 10,
+      "wins": 4,
+      "win_rate": 0.4,
+      "recent_win_rate": 0.4
+    },
+    {
+      "team": "team gunnar",
+      "elo": 1470.4,
+      "matches": 12,
+      "wins": 5,
+      "win_rate": 0.417,
+      "recent_win_rate": 0.417
+    },
+    {
+      "team": "_PowerRangers",
+      "elo": 1470.3,
+      "matches": 114,
+      "wins": 50,
+      "win_rate": 0.439,
+      "recent_win_rate": 0.4
+    },
+    {
+      "team": "Australia",
+      "elo": 1470.3,
+      "matches": 6,
+      "wins": 2,
+      "win_rate": 0.333,
+      "recent_win_rate": 0.333
+    },
+    {
+      "team": "CDUB",
+      "elo": 1470.3,
+      "matches": 4,
+      "wins": 1,
+      "win_rate": 0.25,
+      "recent_win_rate": 0.25
+    },
+    {
+      "team": "Team Cobra",
+      "elo": 1469.6,
+      "matches": 10,
+      "wins": 3,
+      "win_rate": 0.3,
+      "recent_win_rate": 0.3
+    },
+    {
+      "team": "KINGSURF",
+      "elo": 1469.5,
+      "matches": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Old Resort",
+      "elo": 1469.5,
+      "matches": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Game Master",
+      "elo": 1469.5,
+      "matches": 6,
+      "wins": 2,
+      "win_rate": 0.333,
+      "recent_win_rate": 0.333
+    },
+    {
+      "team": "Rising Rage",
+      "elo": 1469.5,
+      "matches": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Venezuela",
+      "elo": 1469.5,
+      "matches": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Godlike",
+      "elo": 1469.5,
+      "matches": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "FunFun",
+      "elo": 1469.5,
+      "matches": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "oveA",
+      "elo": 1469.5,
+      "matches": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "ODM",
+      "elo": 1469.5,
+      "matches": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Team Tajikistan",
+      "elo": 1469.3,
+      "matches": 6,
+      "wins": 2,
+      "win_rate": 0.333,
+      "recent_win_rate": 0.333
+    },
+    {
+      "team": "zxcursed Team",
+      "elo": 1469.2,
+      "matches": 12,
+      "wins": 5,
+      "win_rate": 0.417,
+      "recent_win_rate": 0.417
+    },
+    {
+      "team": "by_Owl Team",
+      "elo": 1469.2,
+      "matches": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "IGNITE",
+      "elo": 1469.1,
+      "matches": 6,
+      "wins": 2,
+      "win_rate": 0.333,
+      "recent_win_rate": 0.333
+    },
+    {
+      "team": "og",
+      "elo": 1468.7,
+      "matches": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Team Syria",
+      "elo": 1468.1,
+      "matches": 4,
+      "wins": 1,
+      "win_rate": 0.25,
+      "recent_win_rate": 0.25
+    },
+    {
+      "team": "PARAGUAY ",
+      "elo": 1468.0,
+      "matches": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Chandogs",
+      "elo": 1468.0,
+      "matches": 25,
+      "wins": 11,
+      "win_rate": 0.44,
+      "recent_win_rate": 0.45
+    },
+    {
+      "team": "Belial Gaming",
+      "elo": 1468.0,
+      "matches": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Mexico",
+      "elo": 1467.8,
+      "matches": 9,
+      "wins": 3,
+      "win_rate": 0.333,
+      "recent_win_rate": 0.333
+    },
+    {
+      "team": "L1GA TEAM",
+      "elo": 1467.8,
+      "matches": 6,
+      "wins": 2,
+      "win_rate": 0.333,
+      "recent_win_rate": 0.333
+    },
+    {
+      "team": "Satan666",
+      "elo": 1467.1,
+      "matches": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Nova Pulse",
+      "elo": 1466.8,
+      "matches": 26,
+      "wins": 12,
+      "win_rate": 0.462,
+      "recent_win_rate": 0.35
+    },
+    {
+      "team": "\u042f\u0427\u0401123",
+      "elo": 1466.7,
+      "matches": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "UF Esports",
+      "elo": 1466.6,
+      "matches": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Team Ireland",
+      "elo": 1465.9,
+      "matches": 6,
+      "wins": 2,
+      "win_rate": 0.333,
+      "recent_win_rate": 0.333
+    },
+    {
+      "team": "Novus Gaming",
+      "elo": 1465.7,
+      "matches": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Basilisk",
+      "elo": 1465.7,
+      "matches": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Trailer Park Boys",
+      "elo": 1465.6,
+      "matches": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "\u4e5d\u5dde\u5fe0\u8bda",
+      "elo": 1465.5,
+      "matches": 4,
+      "wins": 1,
+      "win_rate": 0.25,
+      "recent_win_rate": 0.25
+    },
+    {
+      "team": "TEAM MONKEYS",
+      "elo": 1465.3,
+      "matches": 12,
+      "wins": 5,
+      "win_rate": 0.417,
+      "recent_win_rate": 0.417
+    },
+    {
+      "team": "PuckChamp",
+      "elo": 1463.6,
+      "matches": 96,
+      "wins": 38,
+      "win_rate": 0.396,
+      "recent_win_rate": 0.5
+    },
+    {
+      "team": "DOWN",
+      "elo": 1463.3,
+      "matches": 5,
+      "wins": 1,
+      "win_rate": 0.2,
+      "recent_win_rate": 0.2
+    },
+    {
+      "team": "Stray Team",
+      "elo": 1462.7,
+      "matches": 12,
+      "wins": 5,
+      "win_rate": 0.417,
+      "recent_win_rate": 0.417
+    },
+    {
+      "team": "Syntax",
+      "elo": 1460.3,
+      "matches": 32,
+      "wins": 16,
+      "win_rate": 0.5,
+      "recent_win_rate": 0.4
+    },
+    {
+      "team": "x5 Gaming",
+      "elo": 1459.4,
+      "matches": 9,
+      "wins": 3,
+      "win_rate": 0.333,
+      "recent_win_rate": 0.333
+    },
+    {
+      "team": "TeamDk",
+      "elo": 1459.4,
+      "matches": 16,
+      "wins": 7,
+      "win_rate": 0.438,
+      "recent_win_rate": 0.438
+    },
+    {
+      "team": "DIREBORN",
+      "elo": 1459.3,
+      "matches": 24,
+      "wins": 11,
+      "win_rate": 0.458,
+      "recent_win_rate": 0.4
+    },
+    {
+      "team": "Panama",
+      "elo": 1458.5,
+      "matches": 5,
+      "wins": 1,
+      "win_rate": 0.2,
+      "recent_win_rate": 0.2
+    },
+    {
+      "team": "MODUS",
+      "elo": 1458.4,
+      "matches": 7,
+      "wins": 2,
+      "win_rate": 0.286,
+      "recent_win_rate": 0.286
+    },
+    {
+      "team": "Team Kinetix",
+      "elo": 1457.3,
+      "matches": 13,
+      "wins": 5,
+      "win_rate": 0.385,
+      "recent_win_rate": 0.385
+    },
+    {
+      "team": "NEW GROWTH",
+      "elo": 1457.3,
+      "matches": 22,
+      "wins": 9,
+      "win_rate": 0.409,
+      "recent_win_rate": 0.35
+    },
+    {
+      "team": "Old blood",
+      "elo": 1457.3,
+      "matches": 4,
+      "wins": 1,
+      "win_rate": 0.25,
+      "recent_win_rate": 0.25
+    },
+    {
+      "team": "COLOMBIA",
+      "elo": 1456.8,
+      "matches": 5,
+      "wins": 1,
+      "win_rate": 0.2,
+      "recent_win_rate": 0.2
+    },
+    {
+      "team": "12.6\u4e2a\u60a0\u8fdc\u706b\u661f\u5c0f\u50bb\u86cb",
+      "elo": 1456.1,
+      "matches": 5,
+      "wins": 1,
+      "win_rate": 0.2,
+      "recent_win_rate": 0.2
+    },
+    {
+      "team": "Egypt",
+      "elo": 1456.0,
+      "matches": 7,
+      "wins": 2,
+      "win_rate": 0.286,
+      "recent_win_rate": 0.286
+    },
+    {
+      "team": "Lithuania",
+      "elo": 1455.6,
+      "matches": 5,
+      "wins": 1,
+      "win_rate": 0.2,
+      "recent_win_rate": 0.2
+    },
+    {
+      "team": "111",
+      "elo": 1455.5,
+      "matches": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Foxy gaming",
+      "elo": 1455.3,
+      "matches": 19,
+      "wins": 8,
+      "win_rate": 0.421,
+      "recent_win_rate": 0.421
+    },
+    {
+      "team": "Slovakia",
+      "elo": 1454.7,
+      "matches": 3,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "TEAM MALAWI",
+      "elo": 1454.7,
+      "matches": 5,
+      "wins": 1,
+      "win_rate": 0.2,
+      "recent_win_rate": 0.2
+    },
+    {
+      "team": "Ivory ",
+      "elo": 1454.4,
+      "matches": 10,
+      "wins": 4,
+      "win_rate": 0.4,
+      "recent_win_rate": 0.4
+    },
+    {
+      "team": "Resp Gaming",
+      "elo": 1454.4,
+      "matches": 7,
+      "wins": 2,
+      "win_rate": 0.286,
+      "recent_win_rate": 0.286
+    },
+    {
+      "team": "\u0432\u0435\u0442\u043c\u043e",
+      "elo": 1454.2,
+      "matches": 3,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Honduras",
+      "elo": 1454.1,
+      "matches": 3,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Midas Club",
+      "elo": 1453.9,
+      "matches": 5,
+      "wins": 1,
+      "win_rate": 0.2,
+      "recent_win_rate": 0.2
+    },
+    {
+      "team": "Guatemala",
+      "elo": 1453.6,
+      "matches": 7,
+      "wins": 2,
+      "win_rate": 0.286,
+      "recent_win_rate": 0.286
+    },
+    {
+      "team": "Team GPK",
+      "elo": 1452.9,
+      "matches": 10,
+      "wins": 3,
+      "win_rate": 0.3,
+      "recent_win_rate": 0.3
+    },
+    {
+      "team": "D Family",
+      "elo": 1452.2,
+      "matches": 14,
+      "wins": 5,
+      "win_rate": 0.357,
+      "recent_win_rate": 0.357
+    },
+    {
+      "team": "Team Bangladesh",
+      "elo": 1452.2,
+      "matches": 3,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Roar",
+      "elo": 1452.1,
+      "matches": 5,
+      "wins": 1,
+      "win_rate": 0.2,
+      "recent_win_rate": 0.2
+    },
+    {
+      "team": "Iceland ",
+      "elo": 1452.1,
+      "matches": 5,
+      "wins": 1,
+      "win_rate": 0.2,
+      "recent_win_rate": 0.2
+    },
+    {
+      "team": "REKONIX",
+      "elo": 1451.8,
+      "matches": 38,
+      "wins": 18,
+      "win_rate": 0.474,
+      "recent_win_rate": 0.25
+    },
+    {
+      "team": "YBN Club",
+      "elo": 1450.9,
+      "matches": 8,
+      "wins": 2,
+      "win_rate": 0.25,
+      "recent_win_rate": 0.25
+    },
+    {
+      "team": "Team NS",
+      "elo": 1449.8,
+      "matches": 11,
+      "wins": 4,
+      "win_rate": 0.364,
+      "recent_win_rate": 0.364
+    },
+    {
+      "team": "Air Defence",
+      "elo": 1446.8,
+      "matches": 24,
+      "wins": 7,
+      "win_rate": 0.292,
+      "recent_win_rate": 0.35
+    },
+    {
+      "team": "Hive",
+      "elo": 1446.1,
+      "matches": 8,
+      "wins": 2,
+      "win_rate": 0.25,
+      "recent_win_rate": 0.25
+    },
+    {
+      "team": "InterActive Philippines",
+      "elo": 1444.5,
+      "matches": 41,
+      "wins": 17,
+      "win_rate": 0.415,
+      "recent_win_rate": 0.45
+    },
+    {
+      "team": "NS Club",
+      "elo": 1444.2,
+      "matches": 4,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": " \u041f\u0410\u041e \u041c\u041e\u0421\u042d\u041d\u0415\u0420\u0413\u041e",
+      "elo": 1441.6,
+      "matches": 4,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Slovenia",
+      "elo": 1441.6,
+      "matches": 4,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Team Zambia (ZAM)",
+      "elo": 1441.4,
+      "matches": 4,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Team Solo",
+      "elo": 1441.4,
+      "matches": 8,
+      "wins": 2,
+      "win_rate": 0.25,
+      "recent_win_rate": 0.25
+    },
+    {
+      "team": "Team Synapse",
+      "elo": 1441.3,
+      "matches": 90,
+      "wins": 45,
+      "win_rate": 0.5,
+      "recent_win_rate": 0.3
+    },
+    {
+      "team": "Crescent",
+      "elo": 1441.3,
+      "matches": 6,
+      "wins": 1,
+      "win_rate": 0.167,
+      "recent_win_rate": 0.167
+    },
+    {
+      "team": "Team Turkmenistan",
+      "elo": 1440.3,
+      "matches": 4,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "ggboom",
+      "elo": 1439.3,
+      "matches": 4,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Grey Track",
+      "elo": 1438.9,
+      "matches": 4,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Tunisia",
+      "elo": 1438.9,
+      "matches": 4,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Palestine",
+      "elo": 1438.9,
+      "matches": 4,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Team Italy",
+      "elo": 1438.9,
+      "matches": 4,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "New Zealand",
+      "elo": 1438.9,
+      "matches": 4,
+      "wins": 0,
+      "win_rate": 0.0,
+      "recent_win_rate": 0.0
+    },
+    {
+      "team": "Aion",
+      "elo": 1437.7,
+      "matches": 12,
+      "wins": 3,
+      "win_rate": 0.25,
+      "recent_win_rate": 0.25
+    },
+    {
+      "team": "Yangon Galacticos",
+      "elo": 1437.1,
+      "matches": 18,
+      "wins": 7,
+      "win_rate": 0.389,
+      "recent_win_rate": 0.389
+    },
+    {
+      "team": "Carstensz Esports",
+      "elo": 1435.3,
+      "matches": 15,
+      "wins": 5,
+      "win_rate": 0.333,
+      "recent_win_rate": 0.333
+    },
+    {
+      "team": "Team Spirit Academy",
+      "elo": 1435.3,
+      "matches": 66,
+      "wins": 27,
+      "win_rate": 0.409,
+      "recent_win_rate": 0.35
+    },
+    {
+      "team": "Recrent Club",
+      "elo": 1435.3,
+      "matches": 7,
+      "wins": 1,
+      "win_rate": 0.143,
+      "recent_win_rate": 0.143
+    },
+    {
+      "team": "enjoy",
+      "elo": 1433.7,
+      "matches": 11,
+      "wins": 3,
+      "win_rate": 0.273,
+      "recent_win_rate": 0.273
+    },
+    {
+      "team": "The goal of all life is death",
+      "elo": 1431.6,
+      "matches": 7,
+      "wins": 1,
+      "win_rate": 0.143,
+      "recent_win_rate": 0.143
+    },
+    {
+      "team": "Night Vision",
+      "elo": 1431.2,
+      "matches": 11,
+      "wins": 3,
+      "win_rate": 0.273,
+      "recent_win_rate": 0.273
+    },
+    {
+      "team": "Ec1ipse",
+      "elo": 1427.1,
+      "matches": 7,
+      "wins": 1,
+      "win_rate": 0.143,
+      "recent_win_rate": 0.143
+    },
+    {
+      "team": "Ghost Sheep",
+      "elo": 1425.5,
+      "matches": 14,
+      "wins": 4,
+      "win_rate": 0.286,
+      "recent_win_rate": 0.286
+    },
+    {
+      "team": "PIZZA HOOK",
+      "elo": 1425.4,
+      "matches": 18,
+      "wins": 6,
+      "win_rate": 0.333,
+      "recent_win_rate": 0.333
+    },
+    {
+      "team": "Dandelions",
+      "elo": 1425.1,
+      "matches": 10,
+      "wins": 2,
+      "win_rate": 0.2,
+      "recent_win_rate": 0.2
+    },
+    {
+      "team": "Team dnm",
+      "elo": 1420.9,
+      "matches": 10,
+      "wins": 2,
+      "win_rate": 0.2,
+      "recent_win_rate": 0.2
+    },
+    {
+      "team": "Summer Bear",
+      "elo": 1419.3,
+      "matches": 25,
+      "wins": 9,
+      "win_rate": 0.36,
+      "recent_win_rate": 0.3
+    },
+    {
+      "team": "salamit",
+      "elo": 1418.4,
+      "matches": 18,
+      "wins": 6,
+      "win_rate": 0.333,
+      "recent_win_rate": 0.333
+    },
+    {
+      "team": "Team iAnnihilate",
+      "elo": 1417.9,
+      "matches": 8,
+      "wins": 1,
+      "win_rate": 0.125,
+      "recent_win_rate": 0.125
+    },
+    {
+      "team": "Cinqueblinks",
+      "elo": 1417.3,
+      "matches": 7,
+      "wins": 1,
+      "win_rate": 0.143,
+      "recent_win_rate": 0.143
+    },
+    {
+      "team": "KW",
+      "elo": 1416.4,
+      "matches": 17,
+      "wins": 6,
+      "win_rate": 0.353,
+      "recent_win_rate": 0.353
+    },
+    {
+      "team": "Amaru Gaming",
+      "elo": 1416.0,
+      "matches": 65,
+      "wins": 29,
+      "win_rate": 0.446,
+      "recent_win_rate": 0.3
+    },
+    {
+      "team": "BALU TEAM",
+      "elo": 1412.6,
+      "matches": 16,
+      "wins": 4,
+      "win_rate": 0.25,
+      "recent_win_rate": 0.25
+    },
+    {
+      "team": "ZENITH",
+      "elo": 1404.1,
+      "matches": 26,
+      "wins": 10,
+      "win_rate": 0.385,
+      "recent_win_rate": 0.3
+    },
+    {
+      "team": "MOUZ",
+      "elo": 1403.8,
+      "matches": 74,
+      "wins": 26,
+      "win_rate": 0.351,
+      "recent_win_rate": 0.3
+    },
+    {
+      "team": "FTS",
+      "elo": 1400.5,
+      "matches": 12,
+      "wins": 2,
+      "win_rate": 0.167,
+      "recent_win_rate": 0.167
+    },
+    {
+      "team": "Yakult Brothers",
+      "elo": 1398.0,
+      "matches": 79,
+      "wins": 34,
+      "win_rate": 0.43,
+      "recent_win_rate": 0.15
+    },
+    {
+      "team": "Mena Warriors",
+      "elo": 1390.4,
+      "matches": 13,
+      "wins": 2,
+      "win_rate": 0.154,
+      "recent_win_rate": 0.154
+    },
+    {
+      "team": "TEAM JENZ",
+      "elo": 1388.9,
+      "matches": 26,
+      "wins": 10,
+      "win_rate": 0.385,
+      "recent_win_rate": 0.25
+    },
+    {
+      "team": "L1 TEAM",
+      "elo": 1386.2,
+      "matches": 10,
+      "wins": 1,
+      "win_rate": 0.1,
+      "recent_win_rate": 0.1
+    },
+    {
+      "team": "FLYING FORTUNE",
+      "elo": 1386.0,
+      "matches": 11,
+      "wins": 1,
+      "win_rate": 0.091,
+      "recent_win_rate": 0.091
+    },
+    {
+      "team": "potn9ki",
+      "elo": 1383.8,
+      "matches": 20,
+      "wins": 4,
+      "win_rate": 0.2,
+      "recent_win_rate": 0.2
+    }
+  ]
+}
