@@ -137,6 +137,16 @@ python src/predict_tournament.py   # ratings, odds table, snapshot JSON
 Team Liquid 24.0%, Team Spirit 23.2%, PARIVISION 16.1% — then a long
 tail (everyone else ≤ 1.5%).
 
+**Validation so far (checked 4 Dec 2026).** All four favourites are 2–0
+after two rounds — 8 series won, 16 maps, 0 lost. Day 1 (2 Dec): Yandex
+2–0 HULIGANI, Liquid 2–0 CyberHero, Spirit 2–0 Inner Circle x Insanity,
+PARIVISION 2–0 Team Lynx. Day 2 / Round 2 (3 Dec): Spirit 2–0 Team
+Nemesis, PARIVISION 2–0 RISE, Liquid 2–0 LGD Gaming (Game 2: Malr1ne's
+mid Pudge comeback from a 21k deficit), Yandex 2–0 PlayTime. Results
+cross-checked across esportport, Hotspawn, Ascend Analytics, tips.gg and
+Dota2ProTracker, recorded in `models/dreamleague_prediction.json` under
+`results_so_far`, and shown in the dashboard's DreamLeague section.
+
 **Assumptions.** No official Swiss draw/fixtures were published yet, so
 there are no fixed fixtures to predict: round 1 pairings are drawn at
 random, later rounds pair teams on equal records (ordered by Buchholz,
