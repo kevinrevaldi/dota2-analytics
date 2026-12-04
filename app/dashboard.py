@@ -142,5 +142,18 @@ if PREDICTION_PATH.exists():
     h2h = pd.DataFrame(pred["head_to_head_bo3_top8"]).T
     st.subheader("Head-to-head: Bo3 series win probability (top 8 by Elo)")
     st.dataframe((h2h * 100).round(1), width="stretch")
+    results = pred.get("results_so_far")
+    if results:
+        st.subheader("Results so far — validation")
+        st.caption(results["note"])
+        for day in results["days"]:
+            st.markdown(f"**{day['date']} — {day['round']}**")
+            st.dataframe(
+                pd.DataFrame(day["results"])[["team", "opponent", "score"]],
+                width="stretch", hide_index=True,
+            )
+        st.caption(
+            f"Four pre-tournament favourites: {results['favorites_record']}."
+        )
 else:
     st.info("Prediction snapshot not found — run src/predict_tournament.py.")
