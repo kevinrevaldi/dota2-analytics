@@ -404,5 +404,64 @@
       "Natus Vincere": 0.468,
       "CyberHero": 0.489
     }
+  },
+  "results_so_far": {
+    "checked_at": "2026-12-04T02:00:00Z",
+    "note": "Day 1 (2 Dec) and Day 2 / Round 2 (3 Dec) series results for the four pre-tournament title favorites, cross-checked across esportport, Hotspawn, Ascend Analytics, tips.gg and Dota2ProTracker.",
+    "days": [
+      {
+        "date": "2026-12-02",
+        "round": "Round 1",
+        "results": [
+          {
+            "team": "Team Yandex",
+            "opponent": "HULIGANI",
+            "score": "2-0"
+          },
+          {
+            "team": "Team Liquid",
+            "opponent": "CyberHero",
+            "score": "2-0"
+          },
+          {
+            "team": "Team Spirit",
+            "opponent": "Inner Circle x Insanity",
+            "score": "2-0"
+          },
+          {
+            "team": "PARIVISION",
+            "opponent": "Team Lynx",
+            "score": "2-0"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-03",
+        "round": "Round 2",
+        "results": [
+          {
+            "team": "Team Spirit",
+            "opponent": "Team Nemesis",
+            "score": "2-0"
+          },
+          {
+            "team": "PARIVISION",
+            "opponent": "RISE",
+            "score": "2-0"
+          },
+          {
+            "team": "Team Liquid",
+            "opponent": "LGD Gaming",
+            "score": "2-0"
+          },
+          {
+            "team": "Team Yandex",
+            "opponent": "PlayTime",
+            "score": "2-0"
+          }
+        ]
+      }
+    ],
+    "favorites_record": "8-0 series, 16-0 maps"
   }
 }
