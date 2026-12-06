@@ -406,8 +406,8 @@
     }
   },
   "results_so_far": {
-    "checked_at": "2026-12-04T02:00:00Z",
-    "note": "Day 1 (2 Dec) and Day 2 / Round 2 (3 Dec) series results for the four pre-tournament title favorites, cross-checked across esportport, Hotspawn, Ascend Analytics, tips.gg and Dota2ProTracker.",
+    "checked_at": "2026-12-06T02:00:00Z",
+    "note": "Day 1 (2 Dec), Day 2 / Round 2 (3 Dec), Round 3 (4 Dec) and Round 4 (5 Dec) series results for the four pre-tournament title favorites. Round 4 cross-checked across Dota2ProTracker, esportsinsider and whichchannel.tv; earlier rounds across esportnow, Dota2ProTracker, cybersports.live and PandaScore (via philippinesbetting.ph).",
     "days": [
       {
         "date": "2026-12-02",
@@ -460,8 +460,55 @@
             "score": "2-0"
           }
         ]
+      },
+      {
+        "date": "2026-12-04",
+        "round": "Round 3",
+        "results": [
+          {
+            "team": "Natus Vincere",
+            "opponent": "Team Spirit",
+            "score": "2-0"
+          },
+          {
+            "team": "Team Liquid",
+            "opponent": "OG",
+            "score": "2-1"
+          },
+          {
+            "team": "Team Yandex",
+            "opponent": "PARIVISION",
+            "score": "2-0"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-05",
+        "round": "Round 4",
+        "results": [
+          {
+            "team": "Team Liquid",
+            "opponent": "LEGION",
+            "score": "2-0"
+          },
+          {
+            "team": "Team Yandex",
+            "opponent": "Natus Vincere",
+            "score": "2-0"
+          },
+          {
+            "team": "LGD Gaming",
+            "opponent": "Team Spirit",
+            "score": "2-0"
+          },
+          {
+            "team": "1w Team",
+            "opponent": "PARIVISION",
+            "score": "2-1"
+          }
+        ]
       }
     ],
-    "favorites_record": "8-0 series, 16-0 maps"
+    "favorites_record": "12-4 series, 25-9 maps"
   }
 }
