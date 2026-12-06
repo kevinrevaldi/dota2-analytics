@@ -137,15 +137,24 @@ python src/predict_tournament.py   # ratings, odds table, snapshot JSON
 Team Liquid 24.0%, Team Spirit 23.2%, PARIVISION 16.1% — then a long
 tail (everyone else ≤ 1.5%).
 
-**Validation so far (checked 4 Dec 2026).** All four favourites are 2–0
-after two rounds — 8 series won, 16 maps, 0 lost. Day 1 (2 Dec): Yandex
-2–0 HULIGANI, Liquid 2–0 CyberHero, Spirit 2–0 Inner Circle x Insanity,
-PARIVISION 2–0 Team Lynx. Day 2 / Round 2 (3 Dec): Spirit 2–0 Team
-Nemesis, PARIVISION 2–0 RISE, Liquid 2–0 LGD Gaming (Game 2: Malr1ne's
-mid Pudge comeback from a 21k deficit), Yandex 2–0 PlayTime. Results
-cross-checked across esportport, Hotspawn, Ascend Analytics, tips.gg and
-Dota2ProTracker, recorded in `models/dreamleague_prediction.json` under
-`results_so_far`, and shown in the dashboard's DreamLeague section.
+**Validation so far (checked 6 Dec 2026).** The four favourites are 12–4
+in series and 25–9 in maps after four rounds. Rounds 1–2: all four went
+2–0 (8 series, 16–0 maps). Day 1 (2 Dec): Yandex 2–0 HULIGANI, Liquid
+2–0 CyberHero, Spirit 2–0 Inner Circle x Insanity, PARIVISION 2–0 Team
+Lynx. Day 2 / Round 2 (3 Dec): Spirit 2–0 Team Nemesis, PARIVISION 2–0
+RISE, Liquid 2–0 LGD Gaming (Game 2: Malr1ne's mid Pudge comeback from
+a 21k deficit), Yandex 2–0 PlayTime. Round 3 (4 Dec) broke the perfect
+run — the two all-favourite clashes both went to the higher-rated side:
+Yandex 2–0 PARIVISION and Liquid 2–1 OG, while Natus Vincere upset
+Spirit 2–0. Round 4 (5 Dec) split 2–2: Yandex stayed perfect with 2–0
+over NaVi and Liquid swept LEGION 2–0, but LGD Gaming upset Spirit 2–0
+and 1w Team beat PARIVISION 2–1. Standings after Round 4: Yandex 4–0
+(8–0 maps), Liquid 4–0 (8–1), Spirit 2–2 (4–4), PARIVISION 2–2 (5–4).
+Round 4 cross-checked across Dota2ProTracker, esportsinsider and
+whichchannel.tv (earlier rounds across esportnow, Dota2ProTracker,
+cybersports.live and PandaScore), recorded in
+`models/dreamleague_prediction.json` under `results_so_far`, and shown
+in the dashboard's DreamLeague section.
 
 **Assumptions.** No official Swiss draw/fixtures were published yet, so
 there are no fixed fixtures to predict: round 1 pairings are drawn at
