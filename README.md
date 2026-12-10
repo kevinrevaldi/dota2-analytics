@@ -137,8 +137,8 @@ python src/predict_tournament.py   # ratings, odds table, snapshot JSON
 Team Liquid 24.0%, Team Spirit 23.2%, PARIVISION 16.1% — then a long
 tail (everyone else ≤ 1.5%).
 
-**Validation so far (checked 6 Dec 2026).** The four favourites are 12–4
-in series and 25–9 in maps after four rounds. Rounds 1–2: all four went
+**Validation so far (checked 8 Dec 2026).** The four favourites are 18–6
+in series and 38–14 in maps after all six rounds. Rounds 1–2: all four went
 2–0 (8 series, 16–0 maps). Day 1 (2 Dec): Yandex 2–0 HULIGANI, Liquid
 2–0 CyberHero, Spirit 2–0 Inner Circle x Insanity, PARIVISION 2–0 Team
 Lynx. Day 2 / Round 2 (3 Dec): Spirit 2–0 Team Nemesis, PARIVISION 2–0
@@ -148,21 +148,80 @@ run — the two all-favourite clashes both went to the higher-rated side:
 Yandex 2–0 PARIVISION and Liquid 2–1 OG, while Natus Vincere upset
 Spirit 2–0. Round 4 (5 Dec) split 2–2: Yandex stayed perfect with 2–0
 over NaVi and Liquid swept LEGION 2–0, but LGD Gaming upset Spirit 2–0
-and 1w Team beat PARIVISION 2–1. Standings after Round 4: Yandex 4–0
-(8–0 maps), Liquid 4–0 (8–1), Spirit 2–2 (4–4), PARIVISION 2–2 (5–4).
-Round 4 cross-checked across Dota2ProTracker, esportsinsider and
+and 1w Team beat PARIVISION 2–1. Round 5 (6 Dec) went 3–1: Yandex beat
+Liquid 2–0 in the clash of the two 4–0 teams and is now the only
+unbeaten team, while PARIVISION swept Aurora 2–0 and Spirit swept
+LEGION 2–0. Standings after Round 5: Yandex 5–0 (10–0 maps), Liquid
+4–1 (8–3), Spirit 3–2 (6–4), PARIVISION 3–2 (7–4). Round 6 (7 Dec)
+went 3–1: Yandex swept 1w 2–0 to finish a perfect 6–0 without dropping
+a map, Liquid rallied past NaVi 2–1, and Spirit swept OG 2–0 — but
+PARIVISION lost 1–2 to LGD Gaming after winning game 1 and were
+eliminated at 3–3, so the defending champions miss the playoffs.
+Final group-stage standings: Yandex 6–0 (12–0 maps), Liquid 5–1
+(10–4), then six teams at 4–2 — NaVi, 1w, Xtreme, Spirit, LGD and
+DO KONCA. Round 6 recorded from GosuGamers' full results list,
+corroborated by Field Level Media's final standings. Round 5 recorded
+from rdy.gg, corroborated by the 7 Dec title-chance movement on
+ensitics.io (Yandex up to 48%) and its Round 6 fixture list; hawk.live
+still showed 6 Dec as 0:0 at check time. Round 4 cross-checked across
+Dota2ProTracker, esportsinsider and
 whichchannel.tv (earlier rounds across esportnow, Dota2ProTracker,
 cybersports.live and PandaScore), recorded in
 `models/dreamleague_prediction.json` under `results_so_far`, and shown
 in the dashboard's DreamLeague section.
+
+**Playoff prediction (8 Dec 2026, before the first quarter-final).**
+Group stage done, bracket set — so the pre-tournament simulation is
+replaced by a playoff-only one. `src/predict_playoffs.py` takes the
+same Elo ratings, updates them with all 72 group-stage series
+(169 maps, K = 32 per map — the same method `team_ratings.py` uses,
+applied chronologically by round; the encoded results reconcile
+exactly with the published final standings), then simulates the actual
+8-team double-elimination bracket 10,000 times. Seeds: 1 Yandex, 2
+Liquid, 3 NaVi, 4 1w, 5 Xtreme, 6 Spirit, 7 LGD, 8 DO KONCA.
+Upper-bracket quarter-finals: Yandex vs DO KONCA, 1w vs Xtreme,
+Liquid vs LGD, NaVi vs Spirit (9–10 Dec); all series Bo3, grand final
+Bo5 on 13 Dec, no bracket reset.
+
+| Team | Seed | Elo (pre → updated) | Title | Grand final | Runner-up |
+| --- | --- | --- | --- | --- | --- |
+| Team Yandex | 1 | 1810.9 → 1928.1 | **72.6%** | 88.9% | 16.4% |
+| Team Liquid | 2 | 1798.3 → 1819.9 | 15.1% | 48.7% | **33.6%** |
+| Team Spirit | 6 | 1800.1 → 1784.5 | 6.3% | 27.8% | 21.4% |
+| Natus Vincere | 3 | 1685.1 → 1754.1 | 3.3% | 17.3% | 14.1% |
+| 1w Team | 4 | 1691.2 → 1725.5 | 1.9% | 10.0% | 8.1% |
+| Xtreme Gaming | 5 | 1595.4 → 1671.7 | 0.5% | 3.4% | 2.9% |
+| LGD Gaming | 7 | 1592.8 → 1661.7 | 0.3% | 3.3% | 3.0% |
+| DO KONCA | 8 | 1494.6 → 1612.6 | 0.1% | 0.6% | 0.5% |
+
+**Model pick: Team Yandex juara, Team Liquid runner-up; grand final
+paling mungkin Yandex vs Liquid (41.3%).** Yandex went from 29.2%
+pre-tournament title odds to 72.6% on a perfect 6–0, 12–0-map group
+stage — the biggest Elo jump in the field (+117.2), ahead of DO KONCA
+(+118.0 from a low base) and Xtreme (+76.3). Spirit is the only
+playoff team whose rating fell (−15.6) after losing 2–0 to both NaVi
+and LGD. Full snapshot in `models/playoff_prediction.json`.
+
+Bracket source note: Liquipedia was attempted first on 8 Dec 2026
+but its page sits behind a Cloudflare Turnstile check that failed 7
+verification attempts, so no data was read from Liquipedia. The
+bracket and seeds come from Field Level Media (QF pairings) and
+GosuGamers (final standings), which agree exactly, cross-checked
+against talkesport and Dot Esports. Sensitivity: with a gentler
+K = 16 update the pick is unchanged but the margins narrow —
+Yandex 59.2% title, Liquid 21.1%, Spirit 13.1% — so treat the exact
+percentages as K-sensitive, not gospel. The lower-bracket
+cross-pairing follows the convention already used in
+`src/predict_tournament.py`.
 
 **Assumptions.** No official Swiss draw/fixtures were published yet, so
 there are no fixed fixtures to predict: round 1 pairings are drawn at
 random, later rounds pair teams on equal records (ordered by Buchholz,
 then Elo) avoiding rematches where a simple swap allows it. Final Swiss
 ranking is wins → Buchholz → Elo; ESL's play-in tiebreaker bracket for
-the last playoff seed is not simulated. Playoff seeding assumes the
-standard 1v8 / 4v5 / 2v7 / 3v6 layout and no grand-final bracket reset.
+the last playoff seed is not simulated. Playoff seeding is now the
+confirmed 1v8 / 4v5 / 2v7 / 3v6 bracket (see Playoff prediction above),
+with no grand-final bracket reset.
 Team Tidebound and RISE have no team-id league matches in the 180-day
 window, so they enter at the 1500 default Elo and are flagged
 `no_data`.
