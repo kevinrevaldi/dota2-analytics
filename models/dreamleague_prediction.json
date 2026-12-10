@@ -406,8 +406,8 @@
     }
   },
   "results_so_far": {
-    "checked_at": "2026-12-06T02:00:00Z",
-    "note": "Day 1 (2 Dec), Day 2 / Round 2 (3 Dec), Round 3 (4 Dec) and Round 4 (5 Dec) series results for the four pre-tournament title favorites. Round 4 cross-checked across Dota2ProTracker, esportsinsider and whichchannel.tv; earlier rounds across esportnow, Dota2ProTracker, cybersports.live and PandaScore (via philippinesbetting.ph).",
+    "checked_at": "2026-12-08T02:55:00Z",
+    "note": "Day 1 (2 Dec) through Round 6 (7 Dec) series results for the four pre-tournament title favorites. Round 6 from GosuGamers' full results list, corroborated by Field Level Media's final standings; PARIVISION lost 1-2 to LGD Gaming and were eliminated at 3-3. Round 5 from rdy.gg, corroborated by the 7 Dec title-chance movement on ensitics.io (Yandex up to 48%, the only unbeaten team) and its Round 6 fixture list; hawk.live still showed Dec 6 as 0:0 at check time. Round 4 cross-checked across Dota2ProTracker, esportsinsider and whichchannel.tv; earlier rounds across esportnow, Dota2ProTracker, cybersports.live and PandaScore (via philippinesbetting.ph).",
     "days": [
       {
         "date": "2026-12-02",
@@ -507,8 +507,55 @@
             "score": "2-1"
           }
         ]
+      },
+      {
+        "date": "2026-12-06",
+        "round": "Round 5",
+        "results": [
+          {
+            "team": "Team Yandex",
+            "opponent": "Team Liquid",
+            "score": "2-0"
+          },
+          {
+            "team": "PARIVISION",
+            "opponent": "Aurora Gaming",
+            "score": "2-0"
+          },
+          {
+            "team": "Team Spirit",
+            "opponent": "LEGION",
+            "score": "2-0"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-07",
+        "round": "Round 6",
+        "results": [
+          {
+            "team": "Team Yandex",
+            "opponent": "1w Team",
+            "score": "2-0"
+          },
+          {
+            "team": "Team Liquid",
+            "opponent": "Natus Vincere",
+            "score": "2-1"
+          },
+          {
+            "team": "Team Spirit",
+            "opponent": "OG",
+            "score": "2-0"
+          },
+          {
+            "team": "PARIVISION",
+            "opponent": "LGD Gaming",
+            "score": "1-2"
+          }
+        ]
       }
     ],
-    "favorites_record": "12-4 series, 25-9 maps"
+    "favorites_record": "18-6 series, 38-14 maps"
   }
 }

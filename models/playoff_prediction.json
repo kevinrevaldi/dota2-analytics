@@ -1,0 +1,179 @@
+{
+  "tournament": {
+    "name": "DreamLeague Season 30",
+    "dates": "2026-12-02 to 2026-12-13",
+    "location": "Online (Europe)",
+    "prize_pool_usd": 750000,
+    "format": "Swiss stage: 6 rounds, all Bo3, top 8 advance; Playoffs: 8-team double elimination, Bo3, Bo5 grand final"
+  },
+  "group_stage": {
+    "checked_at": "2026-12-08T02:55:00Z",
+    "standings_source": "GosuGamers (full results + final standings), cross-checked against Dot Esports (rounds 1-5) and Field Level Media (final standings + QF pairings)",
+    "seeds": {
+      "1": "Team Yandex",
+      "2": "Team Liquid",
+      "3": "Natus Vincere",
+      "4": "1w Team",
+      "5": "Xtreme Gaming",
+      "6": "Team Spirit",
+      "7": "LGD Gaming",
+      "8": "DO KONCA"
+    },
+    "note": "PARIVISION, defending champions and a pre-tournament favourite (16.1% title odds), finished 3-3 and were eliminated; Team Yandex went 6-0 without dropping a map."
+  },
+  "bracket": {
+    "source": "Field Level Media (UB QF pairings, 9 Dec) + GosuGamers final standings (seeds 1-8), cross-checked against talkesport (playoff schedule 9-13 Dec) and Dot Esports (format: all Bo3, Bo5 grand final). Liquipedia was attempted first on 8 Dec 2026 but its page is behind a Cloudflare Turnstile check that failed 7 verification attempts (02:53-03:01 UTC), so no bracket data was read from Liquipedia; the two agreeing independent sources above were used instead.",
+    "upper_qf": [
+      {
+        "match": "QF1",
+        "teams": [
+          "Team Yandex",
+          "DO KONCA"
+        ]
+      },
+      {
+        "match": "QF2",
+        "teams": [
+          "1w Team",
+          "Xtreme Gaming"
+        ]
+      },
+      {
+        "match": "QF3",
+        "teams": [
+          "Team Liquid",
+          "LGD Gaming"
+        ]
+      },
+      {
+        "match": "QF4",
+        "teams": [
+          "Natus Vincere",
+          "Team Spirit"
+        ]
+      }
+    ],
+    "format": "All series Bo3 except the grand final (Bo5, no bracket reset). Lower-bracket cross-pairing follows the convention in src/predict_tournament.py."
+  },
+  "method": {
+    "ratings": "Pre-tournament Elo from models/team_ratings.json, updated with all 72 group-stage series (169 maps) at K=32 per map \u2014 the same method team_ratings.py uses, applied chronologically by round.",
+    "simulation": "Monte Carlo over the actual 8-team double-elimination bracket (fixed seeds, no re-simulated Swiss).",
+    "simulations": 10000,
+    "seed": 20261208
+  },
+  "prediction": {
+    "champion": "Team Yandex",
+    "runner_up": "Team Liquid",
+    "most_likely_grand_final": [
+      "Team Liquid",
+      "Team Yandex"
+    ],
+    "most_likely_grand_final_prob": 0.4131
+  },
+  "teams": [
+    {
+      "team": "Team Yandex",
+      "seed": 1,
+      "group_stage_record": "6-0",
+      "elo_pre_tournament": 1810.9,
+      "elo_updated": 1928.1,
+      "title_prob": 0.7256,
+      "grand_final_prob": 0.8892,
+      "runner_up_prob": 0.1636,
+      "top4_prob": 0.9657,
+      "expected_placement": 1.5,
+      "most_likely_placement": 1
+    },
+    {
+      "team": "Team Liquid",
+      "seed": 2,
+      "group_stage_record": "5-1",
+      "elo_pre_tournament": 1798.3,
+      "elo_updated": 1819.9,
+      "title_prob": 0.1508,
+      "grand_final_prob": 0.4872,
+      "runner_up_prob": 0.3364,
+      "top4_prob": 0.7899,
+      "expected_placement": 2.98,
+      "most_likely_placement": 2
+    },
+    {
+      "team": "Team Spirit",
+      "seed": 6,
+      "group_stage_record": "4-2",
+      "elo_pre_tournament": 1800.1,
+      "elo_updated": 1784.5,
+      "title_prob": 0.0634,
+      "grand_final_prob": 0.2778,
+      "runner_up_prob": 0.2144,
+      "top4_prob": 0.6365,
+      "expected_placement": 3.73,
+      "most_likely_placement": 5
+    },
+    {
+      "team": "Natus Vincere",
+      "seed": 3,
+      "group_stage_record": "4-2",
+      "elo_pre_tournament": 1685.1,
+      "elo_updated": 1754.1,
+      "title_prob": 0.0327,
+      "grand_final_prob": 0.1732,
+      "runner_up_prob": 0.1405,
+      "top4_prob": 0.493,
+      "expected_placement": 4.23,
+      "most_likely_placement": 5
+    },
+    {
+      "team": "1w Team",
+      "seed": 4,
+      "group_stage_record": "4-2",
+      "elo_pre_tournament": 1691.2,
+      "elo_updated": 1725.5,
+      "title_prob": 0.0193,
+      "grand_final_prob": 0.1004,
+      "runner_up_prob": 0.0811,
+      "top4_prob": 0.5232,
+      "expected_placement": 4.42,
+      "most_likely_placement": 5
+    },
+    {
+      "team": "Xtreme Gaming",
+      "seed": 5,
+      "group_stage_record": "4-2",
+      "elo_pre_tournament": 1595.4,
+      "elo_updated": 1671.7,
+      "title_prob": 0.0048,
+      "grand_final_prob": 0.0336,
+      "runner_up_prob": 0.0288,
+      "top4_prob": 0.2835,
+      "expected_placement": 5.22,
+      "most_likely_placement": 5
+    },
+    {
+      "team": "LGD Gaming",
+      "seed": 7,
+      "group_stage_record": "4-2",
+      "elo_pre_tournament": 1592.8,
+      "elo_updated": 1661.7,
+      "title_prob": 0.0026,
+      "grand_final_prob": 0.0326,
+      "runner_up_prob": 0.03,
+      "top4_prob": 0.2345,
+      "expected_placement": 5.54,
+      "most_likely_placement": 7
+    },
+    {
+      "team": "DO KONCA",
+      "seed": 8,
+      "group_stage_record": "4-2",
+      "elo_pre_tournament": 1494.6,
+      "elo_updated": 1612.6,
+      "title_prob": 0.0008,
+      "grand_final_prob": 0.006,
+      "runner_up_prob": 0.0052,
+      "top4_prob": 0.0737,
+      "expected_placement": 6.38,
+      "most_likely_placement": 7
+    }
+  ]
+}
