@@ -56,7 +56,7 @@
     "format": "All series Bo3 except the grand final (Bo5, no bracket reset). Lower-bracket cross-pairing follows the convention in src/predict_tournament.py."
   },
   "method": {
-    "ratings": "Pre-tournament Elo from models/team_ratings.json, updated with all 72 group-stage series (169 maps) at K=32 per map \u2014 the same method team_ratings.py uses, applied chronologically by round.",
+    "ratings": "Pre-tournament Elo from models/team_ratings.json, updated with all 72 group-stage series (169 maps) at K=32 per map — the same method team_ratings.py uses, applied chronologically by round.",
     "simulation": "Monte Carlo over the actual 8-team double-elimination bracket (fixed seeds, no re-simulated Swiss).",
     "simulations": 10000,
     "seed": 20261208
@@ -175,5 +175,68 @@
       "expected_placement": 6.38,
       "most_likely_placement": 7
     }
-  ]
+  ],
+  "validation": {
+    "checked_at": "2026-12-11T03:16:00Z",
+    "source": "GosuGamers Day 2 playoff report, cross-checked against StatRadar team results and esportnow bracket",
+    "results": [
+      {
+        "date": "2026-12-09",
+        "stage": "Upper bracket quarter-final",
+        "winner": "1w Team",
+        "loser": "Xtreme Gaming",
+        "score": "2-0",
+        "model_favourite": "1w Team",
+        "model_correct": true
+      },
+      {
+        "date": "2026-12-09",
+        "stage": "Upper bracket quarter-final",
+        "winner": "Team Yandex",
+        "loser": "DO KONCA",
+        "score": "2-0",
+        "model_favourite": "Team Yandex",
+        "model_correct": true
+      },
+      {
+        "date": "2026-12-09",
+        "stage": "Upper bracket quarter-final",
+        "winner": "Natus Vincere",
+        "loser": "Team Spirit",
+        "score": "2-0",
+        "model_favourite": "Team Spirit",
+        "model_correct": false
+      },
+      {
+        "date": "2026-12-10",
+        "stage": "Upper bracket quarter-final",
+        "winner": "Team Liquid",
+        "loser": "LGD Gaming",
+        "score": "2-0",
+        "model_favourite": "Team Liquid",
+        "model_correct": true
+      },
+      {
+        "date": "2026-12-10",
+        "stage": "Upper bracket semi-final",
+        "winner": "Team Yandex",
+        "loser": "1w Team",
+        "score": "2-0",
+        "model_favourite": "Team Yandex",
+        "model_correct": true
+      },
+      {
+        "date": "2026-12-10",
+        "stage": "Upper bracket semi-final",
+        "winner": "Team Liquid",
+        "loser": "Natus Vincere",
+        "score": "2-1",
+        "model_favourite": "Team Liquid",
+        "model_correct": true
+      }
+    ],
+    "model_direction_record": "5-1 series",
+    "status": "Both model picks alive: Team Yandex (champion pick) and Team Liquid (runner-up pick) meet in the upper bracket final on 12 Dec, each guaranteed at least top 3. No team eliminated yet; lower bracket round 1 (DO KONCA vs Xtreme Gaming, Team Spirit vs LGD Gaming) plays 11 Dec.",
+    "next": "Upper bracket final Team Yandex vs Team Liquid, 12 Dec; grand final 13 Dec (Bo5)."
+  }
 }
