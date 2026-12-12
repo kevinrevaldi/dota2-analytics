@@ -214,19 +214,26 @@ percentages as K-sensitive, not gospel. The lower-bracket
 cross-pairing follows the convention already used in
 `src/predict_tournament.py`.
 
-**Playoff validation (checked 11 Dec 2026).** Upper bracket done through
-the semi-finals, and both model picks are still alive. Quarter-finals:
-1w 2–0 Xtreme, Yandex 2–0 DO KONCA, NaVi 2–0 Spirit (9 Dec), Liquid
-2–0 LGD (10 Dec). Semi-finals (10 Dec): Yandex 2–0 1w — a 16-map win
-streak in the tournament — and Liquid 2–1 NaVi. Yandex and Liquid meet
-in the upper bracket final on 12 Dec for the first grand-final spot,
-each already guaranteed at least top 3. No team is eliminated yet:
-lower bracket round 1 (DO KONCA vs Xtreme, Spirit vs LGD) plays 11 Dec,
-with 1w and NaVi waiting in the lower quarter-finals. Model direction
-so far: **5–1 in series** — the only miss is NaVi over Spirit, the
-closest Elo pairing of the quarter-finals (1754 vs 1785). Results
-recorded from GosuGamers' Day 2 report, cross-checked against StatRadar
-and esportnow, in `models/playoff_prediction.json` under `validation`.
+**Playoff validation (checked 12 Dec 2026).** Both model picks are
+still alive, and the lower bracket has produced the tournament's
+surprise run. Quarter-finals: 1w 2–0 Xtreme, Yandex 2–0 DO KONCA,
+NaVi 2–0 Spirit (9 Dec), Liquid 2–0 LGD (10 Dec). Upper semi-finals
+(10 Dec): Yandex 2–0 1w — a 16-map win streak in the tournament — and
+Liquid 2–1 NaVi. Lower bracket (11 Dec): DO KONCA 2–0 Xtreme and
+Spirit 2–1 LGD in round 1, then DO KONCA 2–0 NaVi in the lower
+quarter-final. Xtreme and LGD are out in 7th–8th, NaVi in 5th–6th;
+five teams remain — Yandex, Liquid, DO KONCA (guaranteed top 4), 1w
+and Spirit. Yandex and Liquid meet in the upper bracket final on
+12 Dec for the first grand-final spot, each already guaranteed at
+least top 3; 1w vs Spirit (lower quarter-final) and DO KONCA vs TBD
+(lower semi-final) also play 12 Dec, with the lower final and Bo5
+grand final on 13 Dec. Model direction so far: **6–3 in series** —
+the misses are NaVi over Spirit (the closest Elo pairing of the
+quarter-finals, 1754 vs 1785) and both DO KONCA wins on 11 Dec: the
+seed-8, lowest-Elo team (1612.6) beat Xtreme (1671.7) and NaVi
+(1754.1) back to back. Results recorded from GosuGamers' Day 2–3
+reports, cross-checked against StatRadar, esportnow, esportsinsider
+and rdy.gg, in `models/playoff_prediction.json` under `validation`.
 
 **Assumptions.** No official Swiss draw/fixtures were published yet, so
 there are no fixed fixtures to predict: round 1 pairings are drawn at
