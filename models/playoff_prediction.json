@@ -177,8 +177,8 @@
     }
   ],
   "validation": {
-    "checked_at": "2026-12-11T03:16:00Z",
-    "source": "GosuGamers Day 2 playoff report, cross-checked against StatRadar team results and esportnow bracket",
+    "checked_at": "2026-12-12T03:16:00Z",
+    "source": "GosuGamers Day 3 playoff report (11 Dec), cross-checked against esportsinsider results and rdy.gg",
     "results": [
       {
         "date": "2026-12-09",
@@ -233,10 +233,37 @@
         "score": "2-1",
         "model_favourite": "Team Liquid",
         "model_correct": true
+      },
+      {
+        "date": "2026-12-11",
+        "stage": "Lower bracket round 1",
+        "winner": "DO KONCA",
+        "loser": "Xtreme Gaming",
+        "score": "2-0",
+        "model_favourite": "Xtreme Gaming",
+        "model_correct": false
+      },
+      {
+        "date": "2026-12-11",
+        "stage": "Lower bracket round 1",
+        "winner": "Team Spirit",
+        "loser": "LGD Gaming",
+        "score": "2-1",
+        "model_favourite": "Team Spirit",
+        "model_correct": true
+      },
+      {
+        "date": "2026-12-11",
+        "stage": "Lower bracket quarter-final",
+        "winner": "DO KONCA",
+        "loser": "Natus Vincere",
+        "score": "2-0",
+        "model_favourite": "Natus Vincere",
+        "model_correct": false
       }
     ],
-    "model_direction_record": "5-1 series",
-    "status": "Both model picks alive: Team Yandex (champion pick) and Team Liquid (runner-up pick) meet in the upper bracket final on 12 Dec, each guaranteed at least top 3. No team eliminated yet; lower bracket round 1 (DO KONCA vs Xtreme Gaming, Team Spirit vs LGD Gaming) plays 11 Dec.",
-    "next": "Upper bracket final Team Yandex vs Team Liquid, 12 Dec; grand final 13 Dec (Bo5)."
+    "model_direction_record": "6-3 series",
+    "status": "Both model picks alive: Team Yandex (champion pick) and Team Liquid (runner-up pick) meet in the upper bracket final on 12 Dec, each guaranteed at least top 3. DO KONCA (seed 8, lowest Elo) won two elimination series on 11 Dec to guarantee top 4 — both were model misses. Eliminated: Xtreme Gaming and LGD Gaming (7th-8th), Natus Vincere (5th-6th). Five teams remain: Yandex, Liquid, DO KONCA, 1w Team, Team Spirit.",
+    "next": "12 Dec: lower quarter-final 1w Team vs Team Spirit, upper bracket final Team Yandex vs Team Liquid, lower semi-final DO KONCA vs TBD; lower final and Bo5 grand final 13 Dec."
   }
 }
