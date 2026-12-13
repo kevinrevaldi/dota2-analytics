@@ -56,7 +56,7 @@
     "format": "All series Bo3 except the grand final (Bo5, no bracket reset). Lower-bracket cross-pairing follows the convention in src/predict_tournament.py."
   },
   "method": {
-    "ratings": "Pre-tournament Elo from models/team_ratings.json, updated with all 72 group-stage series (169 maps) at K=32 per map — the same method team_ratings.py uses, applied chronologically by round.",
+    "ratings": "Pre-tournament Elo from models/team_ratings.json, updated with all 72 group-stage series (169 maps) at K=32 per map \u2014 the same method team_ratings.py uses, applied chronologically by round.",
     "simulation": "Monte Carlo over the actual 8-team double-elimination bracket (fixed seeds, no re-simulated Swiss).",
     "simulations": 10000,
     "seed": 20261208
@@ -177,8 +177,8 @@
     }
   ],
   "validation": {
-    "checked_at": "2026-12-12T03:16:00Z",
-    "source": "GosuGamers Day 3 playoff report (11 Dec), cross-checked against esportsinsider results and rdy.gg",
+    "checked_at": "2026-12-13T03:16:00Z",
+    "source": "GosuGamers Day 4 playoff report (12 Dec, published 2026-12-12T21:00Z), cross-checked against Hotspawn Day 4 recap, dotascore and shotcall.gg bracket",
     "results": [
       {
         "date": "2026-12-09",
@@ -260,10 +260,37 @@
         "score": "2-0",
         "model_favourite": "Natus Vincere",
         "model_correct": false
+      },
+      {
+        "date": "2026-12-12",
+        "stage": "Lower bracket quarter-final",
+        "winner": "1w Team",
+        "loser": "Team Spirit",
+        "score": "2-1",
+        "model_favourite": "Team Spirit",
+        "model_correct": false
+      },
+      {
+        "date": "2026-12-12",
+        "stage": "Upper bracket final",
+        "winner": "Team Yandex",
+        "loser": "Team Liquid",
+        "score": "2-0",
+        "model_favourite": "Team Yandex",
+        "model_correct": true
+      },
+      {
+        "date": "2026-12-12",
+        "stage": "Lower bracket semi-final",
+        "winner": "1w Team",
+        "loser": "DO KONCA",
+        "score": "2-0",
+        "model_favourite": "1w Team",
+        "model_correct": true
       }
     ],
-    "model_direction_record": "6-3 series",
-    "status": "Both model picks alive: Team Yandex (champion pick) and Team Liquid (runner-up pick) meet in the upper bracket final on 12 Dec, each guaranteed at least top 3. DO KONCA (seed 8, lowest Elo) won two elimination series on 11 Dec to guarantee top 4 — both were model misses. Eliminated: Xtreme Gaming and LGD Gaming (7th-8th), Natus Vincere (5th-6th). Five teams remain: Yandex, Liquid, DO KONCA, 1w Team, Team Spirit.",
-    "next": "12 Dec: lower quarter-final 1w Team vs Team Spirit, upper bracket final Team Yandex vs Team Liquid, lower semi-final DO KONCA vs TBD; lower final and Bo5 grand final 13 Dec."
+    "model_direction_record": "8-4 series",
+    "status": "Team Yandex (champion pick) beat Team Liquid 2-0 in the upper bracket final to reach the grand final at 18-0 in maps, guaranteed at least runner-up. Team Liquid (runner-up pick) drops to the lower bracket final vs 1w Team on 13 Dec and must win it to reach the predicted Yandex vs Liquid grand final. Eliminated on 12 Dec: Team Spirit (5th-6th, lost 1-2 to 1w Team) and DO KONCA (4th, lost 0-2 to 1w Team). Three teams remain: Yandex, Liquid, 1w Team.",
+    "next": "13 Dec (final day): lower bracket final Team Liquid vs 1w Team, then Bo5 grand final Team Yandex vs lower-final winner."
   }
 }
