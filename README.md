@@ -214,26 +214,32 @@ percentages as K-sensitive, not gospel. The lower-bracket
 cross-pairing follows the convention already used in
 `src/predict_tournament.py`.
 
-**Playoff validation (checked 12 Dec 2026).** Both model picks are
-still alive, and the lower bracket has produced the tournament's
-surprise run. Quarter-finals: 1w 2–0 Xtreme, Yandex 2–0 DO KONCA,
-NaVi 2–0 Spirit (9 Dec), Liquid 2–0 LGD (10 Dec). Upper semi-finals
-(10 Dec): Yandex 2–0 1w — a 16-map win streak in the tournament — and
-Liquid 2–1 NaVi. Lower bracket (11 Dec): DO KONCA 2–0 Xtreme and
-Spirit 2–1 LGD in round 1, then DO KONCA 2–0 NaVi in the lower
-quarter-final. Xtreme and LGD are out in 7th–8th, NaVi in 5th–6th;
-five teams remain — Yandex, Liquid, DO KONCA (guaranteed top 4), 1w
-and Spirit. Yandex and Liquid meet in the upper bracket final on
-12 Dec for the first grand-final spot, each already guaranteed at
-least top 3; 1w vs Spirit (lower quarter-final) and DO KONCA vs TBD
-(lower semi-final) also play 12 Dec, with the lower final and Bo5
-grand final on 13 Dec. Model direction so far: **6–3 in series** —
-the misses are NaVi over Spirit (the closest Elo pairing of the
-quarter-finals, 1754 vs 1785) and both DO KONCA wins on 11 Dec: the
-seed-8, lowest-Elo team (1612.6) beat Xtreme (1671.7) and NaVi
-(1754.1) back to back. Results recorded from GosuGamers' Day 2–3
-reports, cross-checked against StatRadar, esportnow, esportsinsider
-and rdy.gg, in `models/playoff_prediction.json` under `validation`.
+**Playoff validation (checked 13 Dec 2026).** The champion pick is
+in the grand final and the runner-up pick is one series away from
+completing the predicted pairing. Quarter-finals: 1w 2–0 Xtreme,
+Yandex 2–0 DO KONCA, NaVi 2–0 Spirit (9 Dec), Liquid 2–0 LGD
+(10 Dec). Upper semi-finals (10 Dec): Yandex 2–0 1w and Liquid
+2–1 NaVi. Lower bracket (11 Dec): DO KONCA 2–0 Xtreme and Spirit
+2–1 LGD in round 1, then DO KONCA 2–0 NaVi in the lower
+quarter-final — Xtreme and LGD out in 7th–8th, NaVi in 5th–6th.
+Penultimate day (12 Dec): 1w reverse-swept Spirit 2–1 in the lower
+quarter-final, Yandex swept Liquid 2–0 in the upper bracket final
+to reach the grand final at 18–0 in maps, and 1w swept DO KONCA
+2–0 in the lower semi-final. Spirit are out in 5th–6th and
+DO KONCA finish 4th; three teams remain — Yandex (grand final,
+guaranteed at least runner-up), Liquid and 1w, who meet in the
+lower bracket final on 13 Dec for the second grand-final spot,
+followed by the Bo5 grand final the same day. Model direction so
+far: **8–4 in series** — the misses are NaVi over Spirit in the
+quarter-finals (the closest Elo pairing, 1754 vs 1785), both
+DO KONCA wins on 11 Dec (the seed-8, lowest-Elo team at 1612.6
+beat Xtreme 1671.7 and NaVi 1754.1 back to back), and 1w over
+Spirit on 12 Dec (1725.5 vs 1784.5). The Yandex over Liquid upper
+final and 1w over DO KONCA lower semi-final both went with the
+model favourite. Results recorded from GosuGamers' Day 2–4
+reports, cross-checked against StatRadar, esportnow,
+esportsinsider, rdy.gg, Hotspawn and dotascore, in
+`models/playoff_prediction.json` under `validation`.
 
 **Assumptions.** No official Swiss draw/fixtures were published yet, so
 there are no fixed fixtures to predict: round 1 pairings are drawn at
