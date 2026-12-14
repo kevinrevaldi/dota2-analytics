@@ -214,32 +214,49 @@ percentages as K-sensitive, not gospel. The lower-bracket
 cross-pairing follows the convention already used in
 `src/predict_tournament.py`.
 
-**Playoff validation (checked 13 Dec 2026).** The champion pick is
-in the grand final and the runner-up pick is one series away from
-completing the predicted pairing. Quarter-finals: 1w 2–0 Xtreme,
-Yandex 2–0 DO KONCA, NaVi 2–0 Spirit (9 Dec), Liquid 2–0 LGD
-(10 Dec). Upper semi-finals (10 Dec): Yandex 2–0 1w and Liquid
-2–1 NaVi. Lower bracket (11 Dec): DO KONCA 2–0 Xtreme and Spirit
-2–1 LGD in round 1, then DO KONCA 2–0 NaVi in the lower
-quarter-final — Xtreme and LGD out in 7th–8th, NaVi in 5th–6th.
-Penultimate day (12 Dec): 1w reverse-swept Spirit 2–1 in the lower
-quarter-final, Yandex swept Liquid 2–0 in the upper bracket final
-to reach the grand final at 18–0 in maps, and 1w swept DO KONCA
-2–0 in the lower semi-final. Spirit are out in 5th–6th and
-DO KONCA finish 4th; three teams remain — Yandex (grand final,
-guaranteed at least runner-up), Liquid and 1w, who meet in the
-lower bracket final on 13 Dec for the second grand-final spot,
-followed by the Bo5 grand final the same day. Model direction so
-far: **8–4 in series** — the misses are NaVi over Spirit in the
-quarter-finals (the closest Elo pairing, 1754 vs 1785), both
-DO KONCA wins on 11 Dec (the seed-8, lowest-Elo team at 1612.6
-beat Xtreme 1671.7 and NaVi 1754.1 back to back), and 1w over
-Spirit on 12 Dec (1725.5 vs 1784.5). The Yandex over Liquid upper
-final and 1w over DO KONCA lower semi-final both went with the
-model favourite. Results recorded from GosuGamers' Day 2–4
-reports, cross-checked against StatRadar, esportnow,
-esportsinsider, rdy.gg, Hotspawn and dotascore, in
-`models/playoff_prediction.json` under `validation`.
+**Playoff validation — FINAL (checked 14 Dec 2026).** The predicted
+grand final happened; the trophy went the other way. Final day
+(13 Dec): Liquid reverse-swept 1w 2–1 in the lower bracket final,
+then reverse-swept Yandex 3–2 in the Bo5 grand final to win
+DreamLeague Season 30. Yandex won the first two maps to reach
+**20–0 in maps** for the tournament — one game from a clean sweep
+of the entire event — before Liquid took three straight (61, 39
+and 47 minutes), with Wisper's Invoker (15/3/20 in game 3, 7/0/19
+in game 5) and miCKe's carry play closing it out. It is the second
+straight final Liquid have won 3–2 over Yandex (BLAST Slam IX,
+29 Nov). Earlier rounds: quarter-finals 1w 2–0 Xtreme, Yandex 2–0
+DO KONCA, NaVi 2–0 Spirit (9 Dec), Liquid 2–0 LGD (10 Dec); upper
+semi-finals (10 Dec) Yandex 2–0 1w, Liquid 2–1 NaVi; lower bracket
+(11 Dec) DO KONCA 2–0 Xtreme, Spirit 2–1 LGD, DO KONCA 2–0 NaVi;
+penultimate day (12 Dec) 1w 2–1 Spirit, Yandex 2–0 Liquid in the
+upper final, 1w 2–0 DO KONCA. Final placements: **1st Liquid,
+2nd Yandex, 3rd 1w, 4th DO KONCA, 5th–6th NaVi and Spirit,
+7th–8th Xtreme and LGD.**
+
+**Verdict.** Grand-final pairing: **correct** — Yandex vs Liquid
+was the model's most likely final (41.3%). Champion and runner-up
+picks: **swapped** — the model had Yandex champion at 72.6% title
+odds and Liquid runner-up at 33.6%; Liquid took the title (15.1%
+title odds) and Yandex finished second (16.4% runner-up odds).
+Final direction record: **9–5 in series (64%)** — the misses are
+NaVi over Spirit in the quarter-finals (the closest Elo pairing,
+1754 vs 1785), both DO KONCA wins on 11 Dec (the seed-8,
+lowest-Elo team at 1612.6 beat Xtreme 1671.7 and NaVi 1754.1 back
+to back), 1w over Spirit on 12 Dec (1725.5 vs 1784.5), and Liquid
+over Yandex in the grand final. Placement reads: Spirit and NaVi
+landed on their modal 5th–6th and LGD on 7th–8th; 1w (3rd) and
+especially DO KONCA (4th, from a 7.4% top-four probability)
+overperformed — three of the four highest top-four-probability
+teams (Yandex, Liquid, 1w) made the top four, with DO KONCA taking
+Spirit's projected slot. Honest read: the K = 32 Elo update priced
+Yandex's perfect group stage heavily, and Yandex still came one
+map from sweeping the whole event, but a single Elo number cannot
+see head-to-head finals form — Liquid had beaten Yandex 3–2 in a
+grand final two weeks earlier, and did it again. Results recorded
+from GosuGamers' Day 2–4 and grand-final reports, cross-checked
+against esports.gg, StatRadar, esportnow, esportsinsider, rdy.gg,
+Hotspawn and dotascore, in `models/playoff_prediction.json` under
+`validation`.
 
 **Assumptions.** No official Swiss draw/fixtures were published yet, so
 there are no fixed fixtures to predict: round 1 pairings are drawn at
