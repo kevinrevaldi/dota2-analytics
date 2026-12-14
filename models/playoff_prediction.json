@@ -56,7 +56,7 @@
     "format": "All series Bo3 except the grand final (Bo5, no bracket reset). Lower-bracket cross-pairing follows the convention in src/predict_tournament.py."
   },
   "method": {
-    "ratings": "Pre-tournament Elo from models/team_ratings.json, updated with all 72 group-stage series (169 maps) at K=32 per map \u2014 the same method team_ratings.py uses, applied chronologically by round.",
+    "ratings": "Pre-tournament Elo from models/team_ratings.json, updated with all 72 group-stage series (169 maps) at K=32 per map — the same method team_ratings.py uses, applied chronologically by round.",
     "simulation": "Monte Carlo over the actual 8-team double-elimination bracket (fixed seeds, no re-simulated Swiss).",
     "simulations": 10000,
     "seed": 20261208
@@ -177,8 +177,8 @@
     }
   ],
   "validation": {
-    "checked_at": "2026-12-13T03:16:00Z",
-    "source": "GosuGamers Day 4 playoff report (12 Dec, published 2026-12-12T21:00Z), cross-checked against Hotspawn Day 4 recap, dotascore and shotcall.gg bracket",
+    "checked_at": "2026-12-14T03:08:00Z",
+    "source": "GosuGamers grand-final report (published 2026-12-13T22:24Z), cross-checked against esports.gg playoff results and final standings (updated 2026-12-14T00:52Z)",
     "results": [
       {
         "date": "2026-12-09",
@@ -287,10 +287,43 @@
         "score": "2-0",
         "model_favourite": "1w Team",
         "model_correct": true
+      },
+      {
+        "date": "2026-12-13",
+        "stage": "Lower bracket final",
+        "winner": "Team Liquid",
+        "loser": "1w Team",
+        "score": "2-1",
+        "model_favourite": "Team Liquid",
+        "model_correct": true
+      },
+      {
+        "date": "2026-12-13",
+        "stage": "Grand final (Bo5)",
+        "winner": "Team Liquid",
+        "loser": "Team Yandex",
+        "score": "3-2",
+        "model_favourite": "Team Yandex",
+        "model_correct": false
       }
     ],
-    "model_direction_record": "8-4 series",
-    "status": "Team Yandex (champion pick) beat Team Liquid 2-0 in the upper bracket final to reach the grand final at 18-0 in maps, guaranteed at least runner-up. Team Liquid (runner-up pick) drops to the lower bracket final vs 1w Team on 13 Dec and must win it to reach the predicted Yandex vs Liquid grand final. Eliminated on 12 Dec: Team Spirit (5th-6th, lost 1-2 to 1w Team) and DO KONCA (4th, lost 0-2 to 1w Team). Three teams remain: Yandex, Liquid, 1w Team.",
-    "next": "13 Dec (final day): lower bracket final Team Liquid vs 1w Team, then Bo5 grand final Team Yandex vs lower-final winner."
+    "model_direction_record": "9-5 series",
+    "status": "FINAL (14 Dec 2026): Team Liquid are DreamLeague Season 30 champions, reverse-sweeping Team Yandex 3-2 in the Bo5 grand final on 13 Dec after trailing 0-2. Liquid reached the final by beating 1w Team 2-1 in the lower bracket final the same day. Yandex won the first two maps to reach 20-0 in maps for the tournament, one game from a clean sweep, before Liquid won three straight (games 3-5 in 61, 39 and 47 minutes). Yandex finish runner-up at 20-3 in maps; 1w Team finish 3rd.",
+    "next": "Tournament complete. No further validation runs.",
+    "final_placements": {
+      "1": "Team Liquid",
+      "2": "Team Yandex",
+      "3": "1w Team",
+      "4": "DO KONCA",
+      "5-6": [
+        "Natus Vincere",
+        "Team Spirit"
+      ],
+      "7-8": [
+        "Xtreme Gaming",
+        "LGD Gaming"
+      ]
+    },
+    "verdict": "Grand-final pairing: CORRECT — Yandex vs Liquid was the model's most likely final (41.3%). Champion and runner-up picks: SWAPPED — the model picked Yandex champion (72.6% title odds) and Liquid runner-up (33.6% runner-up odds); Liquid won the title (15.1% title odds) and Yandex finished second (16.4% runner-up odds). Final model direction record: 9-5 in series (64%). Misses: NaVi over Spirit (QF), both DO KONCA wins on 11 Dec, 1w over Spirit (12 Dec), and Liquid over Yandex in the grand final. Placement reads: Spirit and NaVi landed on their modal 5th-6th, LGD on 7th-8th; 1w (3rd, 52.3% top-4 odds) and especially DO KONCA (4th from a 7.4% top-4 probability and the lowest Elo) overperformed; three of the four highest top-4-probability teams (Yandex, Liquid, 1w) made the top four, with DO KONCA taking Spirit's projected slot. Honest read: the Elo model priced Yandex's perfect group stage heavily (K=32) and still had them one map from a clean sweep of the entire event, but it underweighted Liquid's head-to-head finals form — Liquid had also beaten Yandex 3-2 in the BLAST Slam IX grand final two weeks earlier, a pattern a single Elo number cannot see."
   }
 }
